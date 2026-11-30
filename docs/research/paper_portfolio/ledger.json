@@ -1,16 +1,16 @@
 {
  "status": "running",
  "start_close": "2026-11-25",
- "as_of_close": "2026-11-25",
+ "as_of_close": "2026-11-27",
  "end_close": "2027-05-26",
- "trading_days": 1,
- "portfolio_value": 4995.0,
- "benchmark_value": 4995.0,
- "mix_60_40_value": 4995.0,
- "cash_fund_value": 4995.0,
- "portfolio_return": -0.001,
- "benchmark_return": -0.001,
- "gap_points": 0.0,
+ "trading_days": 3,
+ "portfolio_value": 5108.85,
+ "benchmark_value": 5191.07,
+ "mix_60_40_value": 5109.94,
+ "cash_fund_value": 4997.97,
+ "portfolio_return": 0.02177,
+ "benchmark_return": 0.03821,
+ "gap_points": -1.64,
  "portfolio_largest_fall": 0.0,
  "benchmark_largest_fall": 0.0,
  "weekly_gap_tstat": null,
@@ -38,16 +38,18 @@
    }
   }
  ],
- "pending": [],
+ "pending": [
+  "002_2026-11-30.json"
+ ],
  "current_weights": {
-  "CSH2": 0.15,
-  "IBTM": 0.05,
-  "IGLS": 0.1,
-  "IWFQ": 0.15,
-  "IWFV": 0.08,
-  "VERG": 0.07,
-  "VUAG": 0.25,
-  "VUKG": 0.15,
+  "CSH2": 0.1467,
+  "IBTM": 0.0484,
+  "IGLS": 0.0977,
+  "IWFQ": 0.1511,
+  "IWFV": 0.0816,
+  "VERG": 0.0702,
+  "VUAG": 0.2537,
+  "VUKG": 0.1506,
   "uninvested": 0.0
  },
  "verdict": null,
@@ -58,6 +60,20 @@
    "benchmark": 4995.0,
    "mix_60_40": 4995.0,
    "cash_fund": 4995.0
+  },
+  {
+   "day": "2026-11-26",
+   "portfolio": 5080.72,
+   "benchmark": 5138.49,
+   "mix_60_40": 5080.32,
+   "cash_fund": 4995.99
+  },
+  {
+   "day": "2026-11-27",
+   "portfolio": 5108.85,
+   "benchmark": 5191.07,
+   "mix_60_40": 5109.94,
+   "cash_fund": 4997.97
   }
  ]
 }
