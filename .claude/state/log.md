@@ -5014,3 +5014,17 @@ Ref: #1281, #1285, #1270, #1271, #1269, #1286, #1287, #1288, #1289, #1127, #1260
 
 **Recommendation.** No live build and no deposit on this evidence. HB is pay for carrying exploit risk and the pay is currently low; it is nonetheless the first candidate with a mechanism, an out-of-sample record and capacity for a small account. The bot stays paused.
 - ΔP: none yet. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_house-vaults-results.md`, `2026-12-01_zero-fee-time-of-day-results.md`.
+
+## [D-2026-12-01-04] 2026-12-01 ~18:20 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 17:11 UTC, decision card "Choose what happens next with the house-pool basket that passed": chose "Keep searching in this direction" (more pools, and rules for when the pay is worth the risk). Window rule: Alex, 2026-11-24 10:44 UTC, "Yes, stricter bar, paper first".
+
+**Result.** Prereg `docs/research/experiments/2026-12-01_house-vaults-replication-prereg.md` (`995fa0c`, before the script was extended and before the pools' prices were downloaded). The 2025-01..2026-10 window has now faced 24 candidates.
+1. **Replication on unseen pools (HA).** Sixteen other GMX (Arbitrum) markets listed before 2024-07-01, hedged by the rule of [D-2026-12-01-03] at 12 bp per hedge trade; twelve qualified on data to 2024. Exam, one look: **13.1%/yr, largest fall 3.1%, 2025 +13.4%, 2026 +10.5%, monthly t 3.58 against 2.87. PASS.** All twelve pools positive over the window. Same venue as part of the first basket, so it confirms the mechanism and adds no safety.
+2. **Measured exploit loss rate (not a strategy).** DefiLlama "Derivatives" protocols with at least $20m of deposits, 2021-01..2026-11: 67 protocol-years, 13 events, **5.2% of deposits a year** equal-weighted (4.0% by size; 3.7% without the Mirror May-2022 entry, an artefact of the rule). Three events carry it: Mango 2022 (100%), Drift 2026 (91%), Ostium 2026 (44%). A loss of 40% or more: about 1 in 17 to 22 protocol-years.
+3. **Pay against risk.** Earned 12.8% and 13.1% in 2025-26; idle dollars 4%; risk about 5%. Worth holding above a pace of about 12%/yr (preregistered rule). Pace over the 60 days to 2026-10-31: 7.2% and 5.9%. Not worth holding now. The switch applied to the past (description only) made 9.5%/yr against 12.8% always-held.
+
+**Action.** HA and the pay rule added to the forward record (rule at `a3f3f53`, from 2026-11-01, interim 2027-02-08, verdict 2027-05-26). No money deposited anywhere.
+
+**Recommendation.** No deposit and no live build now: the edge is real (two preregistered passes) but at today's pace it does not cover its measured risk. Revisit when the pace is above about 12%/yr. The bot stays paused.
+- ΔP: none yet. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_house-vaults-replication-results.md`.

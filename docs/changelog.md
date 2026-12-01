@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Being the house, part two** (research; `docs/research/experiments/2026-12-01_house-vaults-replication-*.md`,
+  `experiments/strategy_search/{house,house_risk}.py`). The hedged-pool rule repeated on twelve pools it had not
+  seen: 13.1% a year in 2025-26, largest fall 3.1%, a second preregistered pass. Measured from every futures
+  venue's record, exploits have cost about 5% of deposits a year, arriving as rare near-total losses (Mango 2022,
+  Drift 2026). Net of that the edge is about 4 points a year over idle dollars on average, and at the pace of
+  autumn 2026 (6% to 7% a year) it does not cover its risk. Forward paper record only. No money, no build.
 - **Being the house, and time of day at zero fees** (research; `docs/research/experiments/2026-12-01_house-vaults-*.md`,
   `2026-12-01_zero-fee-time-of-day-*.md`, `experiments/strategy_search/{house,zero_fee}.py`). After Alex asked
   for more, online research found futures venues that charge retail accounts no fee. Re-costed there, the
