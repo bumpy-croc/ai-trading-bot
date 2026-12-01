@@ -353,12 +353,110 @@ def exam(raw: Path) -> None:
     print(json.dumps(out, indent=1, sort_keys=True))
 
 
+# ------------------------------------------------- buying pressure, traded daily (last round)
+# docs/research/experiments/2026-12-01_last-round-three-leads-prereg.md, Lead 2.
+
+DAILY = {"B7": (7, 5), "B3": (3, 2), "B1": (1, 1)}  # days averaged, days required
+DAILY_PRIOR = 18
+
+
+def daily_candidates(m: data_mod.Market, raw: Path) -> tuple[dict, pd.DataFrame]:
+    rank, univ = strat.prepare(m)
+    pos = load_positioning(raw, m.close.index, m.close.columns)
+    seasoned = pos["A"].notna().cumsum() >= MIN_DAYS
+    liq = eng.liquidity(m.qvol)
+    days = m.close.index[m.close.index >= pd.Timestamp("2021-12-01", tz="UTC")]
+    out = {}
+    for name, (window, need) in DAILY.items():
+        score = pos["K"].rolling(window, min_periods=need).mean().where(seasoned)
+        hi, lo = strat._quintile_legs(neutral(score, liq, univ, days), univ)
+        out[name] = strat._long_short(hi, lo)  # a target every day
+    return out, rank
+
+
+def daily_design(raw: Path) -> None:
+    m = data_mod.build().truncate(DESIGN_CUTOFF)
+    assert m.close.index[-1] <= pd.Timestamp(DESIGN_CUTOFF, tz="UTC")
+    cands, rank = daily_candidates(m, raw)
+    out: dict = {"candidates": {}}
+    qualifying = []
+    for name, targets in cands.items():
+        res = eng.vol_targeted(m.close, m.funding, rank, targets)
+        day = first_active(res).date().isoformat()
+        fit, val, both = (eng.metrics(res, *w) for w in ((day, FIT[1]), VAL, (day, DESIGN_ALL[1])))
+        ok = (
+            fit["sharpe"] >= SHORTLIST["fit_sharpe"]
+            and val["sharpe"] >= SHORTLIST["val_sharpe"]
+            and both["max_dd"] <= SHORTLIST["max_dd"]
+            and both["worst_day"] >= SHORTLIST["worst_day"]
+        )
+        gross = eng.window(res.extra["unlevered"].gross_returns, day, DESIGN_ALL[1])
+        out["candidates"][name] = {
+            "first_position": day,
+            "fit": fit,
+            "validation": val,
+            "design": both,
+            "before_costs_sharpe_unscaled": float(gross.mean() / gross.std() * np.sqrt(eng.ANN)),
+            "years": {y: v for y, v in eng.yearly(res).items() if y >= 2022},
+            "qualifies": bool(ok),
+        }
+        if ok:
+            qualifying.append((fit["sharpe"], name))
+    short = [n for _, n in sorted(qualifying, reverse=True)[:1]]
+    out["shortlist"] = short
+    (RESULTS / "positioning_daily_design.json").write_text(json.dumps(out, indent=1, sort_keys=True))
+    (RESULTS / "positioning_daily_shortlist.json").write_text(json.dumps({"shortlist": short}, indent=1))
+    for name, c in out["candidates"].items():
+        d = c["design"]
+        print(
+            f"{name} from {c['first_position']} fit {c['fit']['sharpe']:+.2f} val {c['validation']['sharpe']:+.2f} "
+            f"cagr {d['cagr']:+.1%} dd {d['max_dd']:.1%} worst {d['worst_day']:+.1%} "
+            f"gross-sharpe {c['before_costs_sharpe_unscaled']:+.2f} turnover {d['turnover_per_year']:.0f} "
+            f"cost {d['cost_per_year']:.1%} funding {d['funding_per_year']:+.1%} {'QUALIFIES' if c['qualifies'] else ''}"
+        )
+        print("   years", {y: round(v, 3) for y, v in c["years"].items()})
+    print("shortlist", short)
+
+
+def daily_exam(raw: Path, n_run: int) -> None:
+    """`n_run`: how many candidates the last-round file actually sends to the window (sets the shared bar)."""
+    short = json.loads((RESULTS / "positioning_daily_shortlist.json").read_text())["shortlist"]
+    if not short:
+        print("empty shortlist: the exam is not run")
+        return
+    m = data_mod.build()
+    cands, rank = daily_candidates(m, raw)
+    bar = NormalDist().inv_cdf(1.0 - 0.05 / (DAILY_PRIOR + n_run))
+    out: dict = {"t_bar": bar, "candidates": {}}
+    for name in short:
+        res = eng.vol_targeted(m.close, m.funding, rank, cands[name])
+        s = eng.metrics(res, *EXAM)
+        r = eng.window(res.returns, *EXAM) - eng.RF_DAILY
+        t = float(r.mean() / r.std() * np.sqrt(len(r)))
+        years = {y: v for y, v in eng.yearly(res).items() if y in (2025, 2026)}
+        base = (
+            s["cagr"] >= 0.10 and s["max_dd"] <= 0.20 and all(v > 0 for v in years.values()) and s["worst_day"] >= -0.10
+        )
+        out["candidates"][name] = {
+            "exam": s,
+            "t": t,
+            "years": years,
+            "verdict": "PASS" if base and t >= bar else "PROVISIONAL" if base else "FAIL",
+        }
+    (RESULTS / "positioning_daily_exam.json").write_text(json.dumps(out, indent=1, sort_keys=True))
+    print(json.dumps(out, indent=1, sort_keys=True))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["download", "design", "exam"])
+    ap.add_argument("mode", choices=["download", "design", "exam", "daily-design", "daily-exam"])
+    ap.add_argument("--n-run", type=int, default=1, help="candidates the last round sends to the exam window")
     ap.add_argument("--raw", type=Path, required=True)
     args = ap.parse_args()
-    {"download": download, "design": design, "exam": exam}[args.mode](args.raw)
+    if args.mode == "daily-exam":
+        daily_exam(args.raw, args.n_run)
+        return
+    {"download": download, "design": design, "exam": exam, "daily-design": daily_design}[args.mode](args.raw)
 
 
 if __name__ == "__main__":
