@@ -184,9 +184,11 @@ def load_delivery(raw: Path, coin: str) -> dict[dt.date, float]:
     return {dt.date.fromisoformat(r["date"]): float(r["delivery_price"]) for r in rows}
 
 
-def build_week(raw: Path, coin: str, day: dt.date, delivery: dict[dt.date, float]) -> dict:
+def build_week(
+    raw: Path, coin: str, day: dt.date, delivery: dict[dt.date, float], expiry: dt.date | None = None
+) -> dict:
     """Everything the three structures need for one entry Friday, or a record of why it was skipped."""
-    expiry = day + dt.timedelta(days=7)
+    expiry = expiry or day + dt.timedelta(days=7)
     f = raw / f"trades_{coin}_{day.isoformat()}.json"
     if not f.exists():
         raise FileNotFoundError(f)
@@ -234,7 +236,7 @@ def build_week(raw: Path, coin: str, day: dt.date, delivery: dict[dt.date, float
         else:
             wings[side] = (k, atm, "at-the-money volatility")
 
-    path = [delivery.get(day + dt.timedelta(days=i)) for i in range(1, 8)]  # Saturday .. next Friday
+    path = [delivery.get(day + dt.timedelta(days=i)) for i in range(1, (expiry - day).days + 1)]  # daily, to settlement
     return out | {
         "s0": s0,
         "t": t,
@@ -273,7 +275,7 @@ def week_returns(w: dict) -> dict[str, float]:
         if i == len(w["path"]) - 1:
             cost += HEDGE_COST * abs(hedge) * price
             break
-        remaining = (6 - i) / 365.0  # path[0] is Saturday 08:00, six days before settlement
+        remaining = (len(w["path"]) - 1 - i) / 365.0  # path[-1] is the settlement itself
         new = 2.0 * black(price, s0, vol, remaining)[2] - 1.0
         cost += HEDGE_COST * abs(new - hedge) * price
         hedge = new
@@ -291,7 +293,7 @@ def week_returns(w: dict) -> dict[str, float]:
 # ------------------------------------------------------------------------- stats
 
 
-def stats(returns: list[tuple[dt.date, float]]) -> dict:
+def stats(returns: list[tuple[dt.date, float]], periods: float = WEEKS) -> dict:
     r = [x for _, x in returns]
     n = len(r)
     if n < 3:
@@ -307,9 +309,9 @@ def stats(returns: list[tuple[dt.date, float]]) -> dict:
         years[str(d.year)] = (1.0 + years.get(str(d.year), 0.0)) * (1.0 + x) - 1.0
     return {
         "weeks": n,
-        "annual_return": equity ** (WEEKS / n) - 1.0 if equity > 0 else -1.0,
-        "annual_vol": sd * math.sqrt(WEEKS),
-        "sharpe": mean / sd * math.sqrt(WEEKS) if sd > 0 else 0.0,
+        "annual_return": equity ** (periods / n) - 1.0 if equity > 0 else -1.0,
+        "annual_vol": sd * math.sqrt(periods),
+        "sharpe": mean / sd * math.sqrt(periods) if sd > 0 else 0.0,
         "t": mean / sd * math.sqrt(n) if sd > 0 else 0.0,
         "largest_fall": dd,
         "worst_week": min(r),
@@ -434,12 +436,115 @@ def exam(raw: Path) -> None:
     print(json.dumps(out, indent=1, sort_keys=True))
 
 
+# ----------------------------------------------------- one-month options (last round)
+# docs/research/experiments/2026-12-01_last-round-three-leads-prereg.md, Lead 1.
+
+MONTHLY_DESIGN = (dt.date(2020, 1, 31), dt.date(2024, 12, 27))  # settlement dates
+MONTHLY_EXAM = (dt.date(2025, 1, 31), dt.date(2026, 10, 30))
+MONTHLY = {"MB": ("BTC",), "ME": ("ETH",), "MX": ("BTC", "ETH")}
+MONTHLY_PRIOR = 18
+
+
+def last_fridays(first: dt.date, last: dt.date) -> list[dt.date]:
+    days = fridays(first, last)
+    return [d for d in days if (d + dt.timedelta(days=7)).month != d.month]
+
+
+def run_monthly(raw: Path, span: tuple[dt.date, dt.date]) -> dict:
+    """Hedged one-month straddles settling inside `span`, per unit notional, keyed by settlement date."""
+    ends = last_fridays(FIRST_FRIDAY, LAST_FRIDAY)
+    pairs = [(a, b) for a, b in zip(ends, ends[1:], strict=False) if span[0] <= b <= span[1]]
+    months: dict[str, list[dict]] = {}
+    for coin in COINS:
+        delivery = load_delivery(raw, coin)
+        rows = []
+        for entry, expiry in pairs:
+            w = build_week(raw, coin, entry, delivery, expiry)
+            if "skipped" not in w:
+                w["returns"] = week_returns(w)
+            rows.append(w)
+        months[coin] = rows
+    series: dict[str, list[tuple[dt.date, float]]] = {k: [] for k in MONTHLY}
+    for i, (_entry, expiry) in enumerate(pairs):
+        for k, coins in MONTHLY.items():
+            total = sum(months[c][i]["returns"]["O2"] / len(coins) for c in coins if "returns" in months[c][i])
+            series[k].append((expiry, total))
+    return {"months": months, "series": series}
+
+
+def describe_monthly(months: dict[str, list[dict]]) -> dict:
+    out = {}
+    for coin, rows in months.items():
+        ok = [w for w in rows if "returns" in w]
+        daily = []
+        for w in ok:
+            last = w["s0"]
+            for price in w["path"]:
+                if price:
+                    daily.append(math.log(price / last))
+                    last = price
+        out[coin] = {
+            "months": len(rows),
+            "skipped": sum("skipped" in w for w in rows),
+            "priced_from": {s: sum(w["atm_source"] == s for w in ok) for s in {w["atm_source"] for w in ok}},
+            "average_implied_vol": st.fmean(w["atm_vol"] for w in ok),
+            "realised_vol_daily": math.sqrt(st.fmean(x * x for x in daily) * 365.0),
+            "average_straddle_premium": st.fmean(w["returns"]["straddle_premium"] for w in ok),
+            "average_days": st.fmean(len(w["path"]) for w in ok),
+        }
+    return out
+
+
+def monthly_design(raw: Path) -> None:
+    res = run_monthly(raw, MONTHLY_DESIGN)
+    out: dict = {"data": describe_monthly(res["months"]), "candidates": {}}
+    qualifying = []
+    for k in MONTHLY:
+        unit = stats(res["series"][k], 12.0)
+        size = min(MAX_L, TARGET_VOL / unit["annual_vol"])
+        s = stats(scaled(res["series"][k], size), 12.0)
+        positive = sum(v > 0 for v in s["years"].values())
+        ok = s["sharpe"] >= SHORTLIST_SHARPE and positive >= SHORTLIST_YEARS
+        out["candidates"][k] = {"size": size, "per_unit": unit, "sized": s, "positive_years": positive, "qualifies": ok}
+        if ok:
+            qualifying.append((s["sharpe"], k))
+    short = [k for _, k in sorted(qualifying, reverse=True)[:1]]
+    out["shortlist"] = short
+    RESULTS.mkdir(exist_ok=True)
+    (RESULTS / "options_monthly_design.json").write_text(json.dumps(out, indent=1, sort_keys=True))
+    (RESULTS / "options_monthly_shortlist.json").write_text(json.dumps({"shortlist": short}, indent=1))
+    print(json.dumps(out, indent=1, sort_keys=True))
+
+
+def monthly_exam(raw: Path, n_run: int) -> None:
+    """`n_run`: how many candidates the last-round file actually sends to the window (sets the shared bar)."""
+    short = json.loads((RESULTS / "options_monthly_shortlist.json").read_text())["shortlist"]
+    if not short:
+        print("empty shortlist: the exam is not run")
+        return
+    sizes = json.loads((RESULTS / "options_monthly_design.json").read_text())["candidates"]
+    res = run_monthly(raw, MONTHLY_EXAM)
+    bar = _bar(MONTHLY_PRIOR + n_run)
+    out: dict = {"t_bar": bar, "data": describe_monthly(res["months"]), "candidates": {}}
+    for k in short:
+        s = stats(scaled(res["series"][k], sizes[k]["size"]), 12.0)
+        base = s["annual_return"] >= 0.10 and s["largest_fall"] <= 0.20 and all(v > 0 for v in s["years"].values())
+        s["verdict"] = "PASS" if base and s["t"] >= bar else "PROVISIONAL" if base else "FAIL"
+        out["candidates"][k] = {"size": sizes[k]["size"], "sized": s}
+    (RESULTS / "options_monthly_exam.json").write_text(json.dumps(out, indent=1, sort_keys=True))
+    print(json.dumps(out, indent=1, sort_keys=True))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["download", "design", "exam"])
+    ap.add_argument("mode", choices=["download", "design", "exam", "monthly-design", "monthly-exam"])
+    ap.add_argument("--n-run", type=int, default=1, help="candidates the last round sends to the exam window")
     ap.add_argument("--raw", type=Path, required=True)
     args = ap.parse_args()
-    {"download": download, "design": design, "exam": exam}[args.mode](args.raw)
+    if args.mode == "monthly-exam":
+        monthly_exam(args.raw, args.n_run)
+        return
+    {"download": download, "design": design, "exam": exam, "monthly-design": monthly_design}[args.mode](args.raw)
 
 
 if __name__ == "__main__":
