@@ -188,10 +188,24 @@ def scores(pos: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     return {k: v.where(seasoned) for k, v in out.items()}
 
 
+def neutral(score: pd.DataFrame, liq: pd.DataFrame, univ: pd.DataFrame, days: pd.DatetimeIndex) -> pd.DataFrame:
+    """Amendment 1: on each rebalance day, what is left of the score after a straight-line fit on ln(liquidity)."""
+    out = pd.DataFrame(np.nan, index=score.index, columns=score.columns)
+    for d in days:
+        y, x = score.loc[d].where(univ.loc[d]), np.log(liq.loc[d])
+        ok = (y.notna() & x.notna()).to_numpy()
+        if ok.sum() >= 6:
+            slope, intercept = np.polyfit(x.to_numpy()[ok], y.to_numpy()[ok], 1)
+            out.loc[d] = y - (intercept + slope * x)
+    return out
+
+
 def candidates(m: data_mod.Market, raw: Path) -> tuple[dict, pd.DataFrame, pd.DataFrame, dict]:
     rank, univ = strat.prepare(m)
     sc = scores(load_positioning(raw, m.close.index, m.close.columns))
     days = eng.weekly_days(m.close.index)
+    liq = eng.liquidity(m.qvol)
+    sc = sc | {f"{k}n": neutral(s, liq, univ, days) for k, s in sc.items()}
     out = {}
     for k, s in sc.items():
         hi, lo = strat._quintile_legs(s, univ)
@@ -236,6 +250,11 @@ def leg_ranks(targets: pd.DataFrame, rank: pd.DataFrame) -> dict:
 # ------------------------------------------------------------------------ stages
 
 
+def first_active(res: eng.Result) -> pd.Timestamp | None:
+    held = res.gross[res.gross > 0]
+    return held.index[0] if len(held) else None
+
+
 def design(raw: Path) -> None:
     m = data_mod.build().truncate(DESIGN_CUTOFF)
     assert m.close.index[-1] <= pd.Timestamp(DESIGN_CUTOFF, tz="UTC")
@@ -244,26 +263,33 @@ def design(raw: Path) -> None:
     qualifying = []
     for name, targets in cands.items():
         res = eng.vol_targeted(m.close, m.funding, rank, targets)
-        fit, val, both = (eng.metrics(res, *w) for w in (FIT, VAL, DESIGN_ALL))
+        start = first_active(res)
+        if start is None:
+            out["candidates"][name] = {"score": SCORES[name[:2]], "testable": False}
+            continue
+        day = start.date().isoformat()
+        fit, val, both = (eng.metrics(res, *w) for w in ((day, FIT[1]), VAL, (day, DESIGN_ALL[1])))
+        testable = fit.get("days", 0) >= 364
+        size_neutral = name[2] == "n"
         ok = (
-            fit["sharpe"] >= SHORTLIST["fit_sharpe"]
+            testable
+            and size_neutral
+            and fit["sharpe"] >= SHORTLIST["fit_sharpe"]
             and val["sharpe"] >= SHORTLIST["val_sharpe"]
             and both["max_dd"] <= SHORTLIST["max_dd"]
             and both["worst_day"] >= SHORTLIST["worst_day"]
         )
-        base = eng.metrics(res.extra["unlevered"], *DESIGN_ALL)
+        gross = eng.window(res.extra["unlevered"].gross_returns, day, DESIGN_ALL[1])
         out["candidates"][name] = {
             "score": SCORES[name[:2]],
+            "size_neutral": size_neutral,
+            "first_position": day,
+            "testable": bool(testable),
             "fit": fit,
             "validation": val,
             "design": both,
-            "before_costs_sharpe_unscaled": float(
-                eng.window(res.extra["unlevered"].gross_returns, *DESIGN_ALL).mean()
-                / eng.window(res.extra["unlevered"].gross_returns, *DESIGN_ALL).std()
-                * np.sqrt(eng.ANN)
-            ),
-            "unscaled": base,
-            "years": {y: v for y, v in eng.yearly(res).items() if y >= 2020},
+            "before_costs_sharpe_unscaled": float(gross.mean() / gross.std() * np.sqrt(eng.ANN)),
+            "years": {y: v for y, v in eng.yearly(res).items() if y >= start.year},
             "legs": leg_ranks(targets, rank),
             "qualifies": bool(ok),
         }
@@ -275,12 +301,25 @@ def design(raw: Path) -> None:
     (RESULTS / "positioning_design.json").write_text(json.dumps(out, indent=1, sort_keys=True))
     (RESULTS / "positioning_shortlist.json").write_text(json.dumps({"shortlist": short}, indent=1))
     for name, c in out["candidates"].items():
+        if "fit" not in c:
+            print(f"{name:5s} never held a position")
+            continue
         print(
-            f"{name:4s} fit {c['fit']['sharpe']:+.2f} val {c['validation']['sharpe']:+.2f} "
-            f"cagr {c['design']['cagr']:+.1%} dd {c['design']['max_dd']:.1%} worst {c['design']['worst_day']:+.1%} "
-            f"gross-sharpe {c['before_costs_sharpe_unscaled']:+.2f} {'QUALIFIES' if c['qualifies'] else ''}"
+            f"{name:5s} from {c['first_position']} fit {c['fit'].get('sharpe', float('nan')):+.2f} "
+            f"val {c['validation']['sharpe']:+.2f} cagr {c['design']['cagr']:+.1%} dd {c['design']['max_dd']:.1%} "
+            f"worst {c['design']['worst_day']:+.1%} gross-sharpe {c['before_costs_sharpe_unscaled']:+.2f} "
+            f"ranks {c['legs']['long_avg_liquidity_rank']:.1f}/{c['legs']['short_avg_liquidity_rank']:.1f} "
+            f"{'' if c['testable'] else 'NOT TESTABLE '}{'QUALIFIES' if c['qualifies'] else ''}"
         )
-    print("rank correlation", json.dumps(out["rank_correlation"], indent=1))
+    for k, v in out["rank_correlation"].items():
+        print(
+            k,
+            "rank correlation",
+            None if v["mean"] is None else round(v["mean"], 3),
+            "t",
+            v["t"] and round(v["t"], 2),
+            v["weeks"],
+        )
     print("shortlist", short)
 
 

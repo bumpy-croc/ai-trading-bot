@@ -88,3 +88,5 @@ Written after seeing the design output of the ten candidates as specified above 
 
 - **Fit period**: for each candidate, from the first day it holds a position to 2023-12-31. A candidate with less than 52 weeks of fit period is reported as not testable and cannot be shortlisted. Validation (2024), the thresholds and the exam are unchanged.
 - **Size-neutral scores**: each Monday, each score is replaced by what is left of it after removing the part explained by the coin's liquidity (the residual of a straight-line fit of the score on the logarithm of the coin's trailing 30-day median traded value, across the universe coins that day). The ten candidates are rerun in this form (C1n+ ... C5n−). **Only size-neutral candidates can be shortlisted.** The figures for the original forms are reported for the record with the corrected fit period and go no further.
+
+**Correction to the paragraph above**: the earlier test of BTC against smaller coins was on 2026-11-10, not 2020-11-10.
