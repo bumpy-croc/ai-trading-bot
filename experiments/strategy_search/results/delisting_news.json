@@ -1,0 +1,1209 @@
+{
+ "announcements": 25,
+ "events": 63,
+ "events_by_year": {
+  "2023": 1,
+  "2024": 12,
+  "2025": 17,
+  "2026": 33
+ },
+ "sides": {
+  "N+": {
+   "account_2025_26": {
+    "cagr": -0.21927113337538628,
+    "max_dd": 0.5030619229506919,
+    "worst_day": -0.06359195794408756
+   },
+   "account_years": {
+    "2023": -0.0045530012637189365,
+    "2024": 0.013472185069296705,
+    "2025": -0.05061856987079549,
+    "2026": -0.33084695961027966
+   },
+   "best_event": 5.3871343708631,
+   "mean_by_year": {
+    "2023": -0.04784802479093974,
+    "2024": 0.012096198697817603,
+    "2025": 0.12686135787312813,
+    "2026": -0.08619432306889066
+   },
+   "mean_funding_per_event": 0.027336029047619042,
+   "mean_net_per_event": -0.00937243202932291,
+   "median_net_per_event": -0.16261813548909942,
+   "share_positive": 0.2222222222222222,
+   "stopped": 19,
+   "t_clustered": 0.5373955382497415,
+   "trade_list": [
+    {
+     "announcement": 287557,
+     "days": 2,
+     "entry": "2026-10-14",
+     "funding": -0.00030000000000000003,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "EPIC"
+    },
+    {
+     "announcement": 282887,
+     "days": 5,
+     "entry": "2026-08-20",
+     "funding": -0.0067001000000000005,
+     "net": -0.0366970330713322,
+     "stopped": false,
+     "token": "ICX"
+    },
+    {
+     "announcement": 282887,
+     "days": 5,
+     "entry": "2026-08-20",
+     "funding": -0.009733259999999999,
+     "net": -0.28398743108664115,
+     "stopped": false,
+     "token": "SCRT"
+    },
+    {
+     "announcement": 282887,
+     "days": 5,
+     "entry": "2026-08-20",
+     "funding": 0.06967068,
+     "net": 0.11440406199592779,
+     "stopped": false,
+     "token": "STORJ"
+    },
+    {
+     "announcement": 281375,
+     "days": 3,
+     "entry": "2026-08-03",
+     "funding": -0.0013818300000000001,
+     "net": -0.036421171190884165,
+     "stopped": false,
+     "token": "ACX"
+    },
+    {
+     "announcement": 281375,
+     "days": 3,
+     "entry": "2026-08-03",
+     "funding": -0.041029869999999996,
+     "net": 2.1509317872049207,
+     "stopped": false,
+     "token": "HFT"
+    },
+    {
+     "announcement": 281375,
+     "days": 3,
+     "entry": "2026-08-03",
+     "funding": 0.02090073,
+     "net": -0.05337078339121736,
+     "stopped": false,
+     "token": "VANRY"
+    },
+    {
+     "announcement": 281375,
+     "days": 2,
+     "entry": "2026-08-03",
+     "funding": -0.0019238699999999998,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "VIC"
+    },
+    {
+     "announcement": 278301,
+     "days": 4,
+     "entry": "2026-06-26",
+     "funding": -0.00866938,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "NFP"
+    },
+    {
+     "announcement": 276280,
+     "days": 5,
+     "entry": "2026-06-05",
+     "funding": 0.0726479,
+     "net": -0.27920402511873377,
+     "stopped": false,
+     "token": "COS"
+    },
+    {
+     "announcement": 276280,
+     "days": 5,
+     "entry": "2026-06-05",
+     "funding": 0.030283369999999997,
+     "net": -0.2769258326456906,
+     "stopped": false,
+     "token": "HIGH"
+    },
+    {
+     "announcement": 276280,
+     "days": 4,
+     "entry": "2026-06-05",
+     "funding": 0.0413528,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "MBOX"
+    },
+    {
+     "announcement": 273798,
+     "days": 4,
+     "entry": "2026-05-13",
+     "funding": -0.00593949,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "ATA"
+    },
+    {
+     "announcement": 273798,
+     "days": 5,
+     "entry": "2026-05-13",
+     "funding": 0.02935555,
+     "net": 0.10375776024144046,
+     "stopped": false,
+     "token": "MLN"
+    },
+    {
+     "announcement": 273798,
+     "days": 5,
+     "entry": "2026-05-13",
+     "funding": 0.01495376,
+     "net": -0.1274618533206734,
+     "stopped": false,
+     "token": "PHB"
+    },
+    {
+     "announcement": 273798,
+     "days": 5,
+     "entry": "2026-05-13",
+     "funding": -0.00704445,
+     "net": -0.26055774687765676,
+     "stopped": false,
+     "token": "SYS"
+    },
+    {
+     "announcement": 271696,
+     "days": 3,
+     "entry": "2026-04-17",
+     "funding": -0.0032765,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "DEGO"
+    },
+    {
+     "announcement": 271696,
+     "days": 2,
+     "entry": "2026-04-17",
+     "funding": -0.00156447,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "DENT"
+    },
+    {
+     "announcement": 271696,
+     "days": 3,
+     "entry": "2026-04-17",
+     "funding": 0.019722200000000002,
+     "net": -0.24303619835078072,
+     "stopped": false,
+     "token": "TRU"
+    },
+    {
+     "announcement": 270759,
+     "days": 4,
+     "entry": "2026-04-09",
+     "funding": -0.009541870000000001,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "FIO"
+    },
+    {
+     "announcement": 270759,
+     "days": 4,
+     "entry": "2026-04-09",
+     "funding": -0.0032809799999999997,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "FUN"
+    },
+    {
+     "announcement": 270759,
+     "days": 5,
+     "entry": "2026-04-09",
+     "funding": -0.0014999999999999998,
+     "net": -0.006499100269959364,
+     "stopped": false,
+     "token": "MDT"
+    },
+    {
+     "announcement": 270759,
+     "days": 5,
+     "entry": "2026-04-09",
+     "funding": 0.018066049999999997,
+     "net": -0.08608052178592807,
+     "stopped": false,
+     "token": "OXT"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": -0.06403602,
+     "net": 0.1562397773409886,
+     "stopped": false,
+     "token": "A2Z"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": -3.3409999999999994e-05,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "FORTH"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": 0.018364039999999998,
+     "net": -0.08632250350229353,
+     "stopped": false,
+     "token": "HOOK"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": 0.022717,
+     "net": -0.046217431188867446,
+     "stopped": false,
+     "token": "LRC"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": 0.01117886,
+     "net": -0.16659081302156398,
+     "stopped": false,
+     "token": "NTRN"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": 0.06501791,
+     "net": 0.28614234642716296,
+     "stopped": false,
+     "token": "RDNT"
+    },
+    {
+     "announcement": 264490,
+     "days": 3,
+     "entry": "2026-02-02",
+     "funding": -0.02577471,
+     "net": 0.41619657193572,
+     "stopped": false,
+     "token": "CHESS"
+    },
+    {
+     "announcement": 264490,
+     "days": 3,
+     "entry": "2026-02-02",
+     "funding": -0.0038088,
+     "net": -0.2577330949250548,
+     "stopped": false,
+     "token": "DF"
+    },
+    {
+     "announcement": 264490,
+     "days": 3,
+     "entry": "2026-02-02",
+     "funding": -0.0032912799999999997,
+     "net": -0.24997942667227446,
+     "stopped": false,
+     "token": "GHST"
+    },
+    {
+     "announcement": 264490,
+     "days": 3,
+     "entry": "2026-02-02",
+     "funding": -0.0017007699999999999,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "NKN"
+    },
+    {
+     "announcement": 258578,
+     "days": 4,
+     "entry": "2025-12-03",
+     "funding": -0.0009000000000000001,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "FIS"
+    },
+    {
+     "announcement": 258578,
+     "days": 5,
+     "entry": "2025-12-03",
+     "funding": -0.00772097,
+     "net": -0.2648048928254435,
+     "stopped": false,
+     "token": "REI"
+    },
+    {
+     "announcement": 258578,
+     "days": 4,
+     "entry": "2025-12-03",
+     "funding": -0.00528377,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "VOXEL"
+    },
+    {
+     "announcement": 254267,
+     "days": 5,
+     "entry": "2025-10-29",
+     "funding": -0.0016690099999999999,
+     "net": 0.1736151935368514,
+     "stopped": false,
+     "token": "FLM"
+    },
+    {
+     "announcement": 254267,
+     "days": 5,
+     "entry": "2025-10-29",
+     "funding": -0.00467475,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "KDA"
+    },
+    {
+     "announcement": 254267,
+     "days": 5,
+     "entry": "2025-10-29",
+     "funding": -0.00110859,
+     "net": -0.18121391256228558,
+     "stopped": false,
+     "token": "PERP"
+    },
+    {
+     "announcement": 246714,
+     "days": 5,
+     "entry": "2025-09-03",
+     "funding": -0.0013210499999999998,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "BAKE"
+    },
+    {
+     "announcement": 246714,
+     "days": 5,
+     "entry": "2025-09-03",
+     "funding": -0.0114294,
+     "net": -0.17635854493939018,
+     "stopped": false,
+     "token": "HIFI"
+    },
+    {
+     "announcement": 239906,
+     "days": 5,
+     "entry": "2025-06-26",
+     "funding": 0.009661659999999999,
+     "net": -0.16261813548909942,
+     "stopped": false,
+     "token": "ALPHA"
+    },
+    {
+     "announcement": 239906,
+     "days": 5,
+     "entry": "2025-06-26",
+     "funding": -0.0017600900000000002,
+     "net": -0.2960788300225955,
+     "stopped": false,
+     "token": "BSW"
+    },
+    {
+     "announcement": 239906,
+     "days": 5,
+     "entry": "2025-06-26",
+     "funding": 0.03253705,
+     "net": -0.031059106370409647,
+     "stopped": false,
+     "token": "LEVER"
+    },
+    {
+     "announcement": 234413,
+     "days": 5,
+     "entry": "2025-04-24",
+     "funding": 1.0427353299999997,
+     "net": 5.3871343708631,
+     "stopped": false,
+     "token": "ALPACA"
+    },
+    {
+     "announcement": 230166,
+     "days": 5,
+     "entry": "2025-03-21",
+     "funding": 0.049871639999999995,
+     "net": 0.001396309928392796,
+     "stopped": false,
+     "token": "AERGO"
+    },
+    {
+     "announcement": 230166,
+     "days": 4,
+     "entry": "2025-03-21",
+     "funding": 0.02795482,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "COMBO"
+    },
+    {
+     "announcement": 230166,
+     "days": 1,
+     "entry": "2025-03-21",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "LINA"
+    },
+    {
+     "announcement": 226076,
+     "days": 2,
+     "entry": "2025-02-17",
+     "funding": -0.00038801,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "AMB"
+    },
+    {
+     "announcement": 226076,
+     "days": 3,
+     "entry": "2025-02-17",
+     "funding": 0.017264659999999998,
+     "net": -0.018369368275941374,
+     "stopped": false,
+     "token": "STMX"
+    },
+    {
+     "announcement": 220874,
+     "days": 4,
+     "entry": "2024-12-18",
+     "funding": 0.0023327999999999995,
+     "net": -0.006466162338119026,
+     "stopped": false,
+     "token": "BLZ"
+    },
+    {
+     "announcement": 218253,
+     "days": 5,
+     "entry": "2024-11-26",
+     "funding": 0.058554089999999996,
+     "net": -0.04367714577667036,
+     "stopped": false,
+     "token": "KEY"
+    },
+    {
+     "announcement": 218253,
+     "days": 5,
+     "entry": "2024-11-26",
+     "funding": 0.08760470999999999,
+     "net": 0.2611118980403483,
+     "stopped": false,
+     "token": "REN"
+    },
+    {
+     "announcement": 215319,
+     "days": 1,
+     "entry": "2024-10-23",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "UNFI"
+    },
+    {
+     "announcement": 207063,
+     "days": 5,
+     "entry": "2024-08-12",
+     "funding": 0.04473387999999999,
+     "net": 0.006495335726585454,
+     "stopped": false,
+     "token": "LOOM"
+    },
+    {
+     "announcement": 207063,
+     "days": 5,
+     "entry": "2024-08-12",
+     "funding": 0.00682366,
+     "net": -0.09335849763537052,
+     "stopped": false,
+     "token": "REEF"
+    },
+    {
+     "announcement": 204921,
+     "days": 5,
+     "entry": "2024-07-08",
+     "funding": 0.06692207,
+     "net": 0.5152703361539802,
+     "stopped": false,
+     "token": "BOND"
+    },
+    {
+     "announcement": 201912,
+     "days": 5,
+     "entry": "2024-06-03",
+     "funding": 0.01342985,
+     "net": -0.13042804243935957,
+     "stopped": false,
+     "token": "OMG"
+    },
+    {
+     "announcement": 201912,
+     "days": 5,
+     "entry": "2024-06-03",
+     "funding": 0.00733431,
+     "net": -0.1408365764437659,
+     "stopped": false,
+     "token": "WAVES"
+    },
+    {
+     "announcement": 201912,
+     "days": 5,
+     "entry": "2024-06-03",
+     "funding": 0.01142572,
+     "net": -0.12695322253568686,
+     "stopped": false,
+     "token": "XEM"
+    },
+    {
+     "announcement": 190856,
+     "days": 5,
+     "entry": "2024-02-06",
+     "funding": 0.00459985,
+     "net": 0.05648711624872494,
+     "stopped": false,
+     "token": "ANT"
+    },
+    {
+     "announcement": 190856,
+     "days": 5,
+     "entry": "2024-02-06",
+     "funding": 0.031370800000000004,
+     "net": 0.17250934537314466,
+     "stopped": false,
+     "token": "XMR"
+    },
+    {
+     "announcement": 153024,
+     "days": 2,
+     "entry": "2023-03-17",
+     "funding": 0.009568779999999999,
+     "net": -0.04784802479093974,
+     "stopped": false,
+     "token": "HNT"
+    }
+   ],
+   "trades": 63,
+   "verdict": "FAIL",
+   "worst_event": -0.32500000000000007
+  },
+  "N-": {
+   "account_2025_26": {
+    "cagr": 0.18184696052189908,
+    "max_dd": 0.12326458680715968,
+    "worst_day": -0.04971915751278339
+   },
+   "account_years": {
+    "2023": 0.00350185257330371,
+    "2024": -0.032452832787948416,
+    "2025": 0.2077725497501599,
+    "2026": 0.12463257076863732
+   },
+   "best_event": 0.6341336525724816,
+   "mean_by_year": {
+    "2023": 0.032720655749422074,
+    "2024": -0.02731790835727298,
+    "2025": 0.12324223514544592,
+    "2026": 0.052029304576510435
+   },
+   "mean_funding_per_event": -0.004898857142857142,
+   "mean_net_per_event": 0.05582525085650113,
+   "median_net_per_event": 0.07374834155121957,
+   "share_positive": 0.6031746031746031,
+   "stopped": 19,
+   "t_clustered": 0.8393858851292763,
+   "trade_list": [
+    {
+     "announcement": 287557,
+     "days": 5,
+     "entry": "2026-10-14",
+     "funding": 0.009961399999999999,
+     "net": 0.2190702791029927,
+     "stopped": false,
+     "token": "EPIC"
+    },
+    {
+     "announcement": 282887,
+     "days": 5,
+     "entry": "2026-08-20",
+     "funding": 0.0067001000000000005,
+     "net": 0.01615380896183394,
+     "stopped": false,
+     "token": "ICX"
+    },
+    {
+     "announcement": 282887,
+     "days": 1,
+     "entry": "2026-08-20",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "SCRT"
+    },
+    {
+     "announcement": 282887,
+     "days": 4,
+     "entry": "2026-08-20",
+     "funding": 0.00377439,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "STORJ"
+    },
+    {
+     "announcement": 281375,
+     "days": 2,
+     "entry": "2026-08-03",
+     "funding": 0.00030000000000000003,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "ACX"
+    },
+    {
+     "announcement": 281375,
+     "days": 1,
+     "entry": "2026-08-03",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "HFT"
+    },
+    {
+     "announcement": 281375,
+     "days": 3,
+     "entry": "2026-08-03",
+     "funding": -0.02090073,
+     "net": 0.027613609159819034,
+     "stopped": false,
+     "token": "VANRY"
+    },
+    {
+     "announcement": 281375,
+     "days": 3,
+     "entry": "2026-08-03",
+     "funding": 0.00621067,
+     "net": 0.5489538907437305,
+     "stopped": false,
+     "token": "VIC"
+    },
+    {
+     "announcement": 278301,
+     "days": 5,
+     "entry": "2026-06-26",
+     "funding": 0.01505508,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "NFP"
+    },
+    {
+     "announcement": 276280,
+     "days": 5,
+     "entry": "2026-06-05",
+     "funding": -0.0726479,
+     "net": 0.32098342190204165,
+     "stopped": false,
+     "token": "COS"
+    },
+    {
+     "announcement": 276280,
+     "days": 5,
+     "entry": "2026-06-05",
+     "funding": -0.030283369999999997,
+     "net": 0.30170296988709333,
+     "stopped": false,
+     "token": "HIGH"
+    },
+    {
+     "announcement": 276280,
+     "days": 1,
+     "entry": "2026-06-05",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "MBOX"
+    },
+    {
+     "announcement": 273798,
+     "days": 5,
+     "entry": "2026-05-13",
+     "funding": 0.01387397,
+     "net": 0.49792041085303407,
+     "stopped": false,
+     "token": "ATA"
+    },
+    {
+     "announcement": 273798,
+     "days": 1,
+     "entry": "2026-05-13",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "MLN"
+    },
+    {
+     "announcement": 273798,
+     "days": 3,
+     "entry": "2026-05-13",
+     "funding": -0.00066033,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "PHB"
+    },
+    {
+     "announcement": 273798,
+     "days": 5,
+     "entry": "2026-05-13",
+     "funding": 0.00704445,
+     "net": 0.2884541989445216,
+     "stopped": false,
+     "token": "SYS"
+    },
+    {
+     "announcement": 271696,
+     "days": 3,
+     "entry": "2026-04-17",
+     "funding": 0.00820325,
+     "net": 0.20212296440988553,
+     "stopped": false,
+     "token": "DEGO"
+    },
+    {
+     "announcement": 271696,
+     "days": 3,
+     "entry": "2026-04-17",
+     "funding": 0.00933111,
+     "net": 0.4676987442011157,
+     "stopped": false,
+     "token": "DENT"
+    },
+    {
+     "announcement": 271696,
+     "days": 3,
+     "entry": "2026-04-17",
+     "funding": -0.019722200000000002,
+     "net": 0.27560032213107066,
+     "stopped": false,
+     "token": "TRU"
+    },
+    {
+     "announcement": 270759,
+     "days": 5,
+     "entry": "2026-04-09",
+     "funding": 0.0234134,
+     "net": 0.5524287321012556,
+     "stopped": false,
+     "token": "FIO"
+    },
+    {
+     "announcement": 270759,
+     "days": 5,
+     "entry": "2026-04-09",
+     "funding": 0.0005823499999999997,
+     "net": 0.5143781034475169,
+     "stopped": false,
+     "token": "FUN"
+    },
+    {
+     "announcement": 270759,
+     "days": 5,
+     "entry": "2026-04-09",
+     "funding": 0.0,
+     "net": -0.005,
+     "stopped": false,
+     "token": "MDT"
+    },
+    {
+     "announcement": 270759,
+     "days": 5,
+     "entry": "2026-04-09",
+     "funding": -0.018066049999999997,
+     "net": 0.07374834155121957,
+     "stopped": false,
+     "token": "OXT"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": 0.02304285,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "A2Z"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": 0.0005634699999999999,
+     "net": 0.3308319940352292,
+     "stopped": false,
+     "token": "FORTH"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": -0.018364039999999998,
+     "net": 0.06316535153823344,
+     "stopped": false,
+     "token": "HOOK"
+    },
+    {
+     "announcement": 268679,
+     "days": 5,
+     "entry": "2026-03-18",
+     "funding": -0.022717,
+     "net": 0.03422352981004718,
+     "stopped": false,
+     "token": "LRC"
+    },
+    {
+     "announcement": 268679,
+     "days": 1,
+     "entry": "2026-03-18",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "NTRN"
+    },
+    {
+     "announcement": 268679,
+     "days": 3,
+     "entry": "2026-03-18",
+     "funding": -0.00048785,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "RDNT"
+    },
+    {
+     "announcement": 264490,
+     "days": 1,
+     "entry": "2026-02-02",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "CHESS"
+    },
+    {
+     "announcement": 264490,
+     "days": 3,
+     "entry": "2026-02-02",
+     "funding": 0.0038088,
+     "net": 0.2542359813641021,
+     "stopped": false,
+     "token": "DF"
+    },
+    {
+     "announcement": 264490,
+     "days": 3,
+     "entry": "2026-02-02",
+     "funding": 0.0032912799999999997,
+     "net": 0.2765079396771647,
+     "stopped": false,
+     "token": "GHST"
+    },
+    {
+     "announcement": 264490,
+     "days": 3,
+     "entry": "2026-02-02",
+     "funding": 0.0072223,
+     "net": 0.3561724572029378,
+     "stopped": false,
+     "token": "NKN"
+    },
+    {
+     "announcement": 258578,
+     "days": 5,
+     "entry": "2025-12-03",
+     "funding": 0.0015,
+     "net": 0.4318195280706595,
+     "stopped": false,
+     "token": "FIS"
+    },
+    {
+     "announcement": 258578,
+     "days": 5,
+     "entry": "2025-12-03",
+     "funding": 0.00772097,
+     "net": 0.31479355717418434,
+     "stopped": false,
+     "token": "REI"
+    },
+    {
+     "announcement": 258578,
+     "days": 5,
+     "entry": "2025-12-03",
+     "funding": 0.00585344,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "VOXEL"
+    },
+    {
+     "announcement": 254267,
+     "days": 1,
+     "entry": "2025-10-29",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "FLM"
+    },
+    {
+     "announcement": 254267,
+     "days": 5,
+     "entry": "2025-10-29",
+     "funding": 0.00516155,
+     "net": 0.19627507699066638,
+     "stopped": false,
+     "token": "KDA"
+    },
+    {
+     "announcement": 254267,
+     "days": 5,
+     "entry": "2025-10-29",
+     "funding": 0.00110859,
+     "net": 0.17789251260457684,
+     "stopped": false,
+     "token": "PERP"
+    },
+    {
+     "announcement": 246714,
+     "days": 5,
+     "entry": "2025-09-03",
+     "funding": 0.0036426799999999997,
+     "net": 0.4608214010002277,
+     "stopped": false,
+     "token": "BAKE"
+    },
+    {
+     "announcement": 246714,
+     "days": 5,
+     "entry": "2025-09-03",
+     "funding": 0.0114294,
+     "net": 0.17960370981751106,
+     "stopped": false,
+     "token": "HIFI"
+    },
+    {
+     "announcement": 239906,
+     "days": 5,
+     "entry": "2025-06-26",
+     "funding": -0.009661659999999999,
+     "net": 0.17149199673306936,
+     "stopped": false,
+     "token": "ALPHA"
+    },
+    {
+     "announcement": 239906,
+     "days": 5,
+     "entry": "2025-06-26",
+     "funding": 0.0017600900000000002,
+     "net": 0.33013513797303806,
+     "stopped": false,
+     "token": "BSW"
+    },
+    {
+     "announcement": 239906,
+     "days": 4,
+     "entry": "2025-06-26",
+     "funding": -0.011857340000000001,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "LEVER"
+    },
+    {
+     "announcement": 234413,
+     "days": 1,
+     "entry": "2025-04-24",
+     "funding": 0.0,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "ALPACA"
+    },
+    {
+     "announcement": 230166,
+     "days": 5,
+     "entry": "2025-03-21",
+     "funding": -0.049871639999999995,
+     "net": -0.015085974055614956,
+     "stopped": false,
+     "token": "AERGO"
+    },
+    {
+     "announcement": 230166,
+     "days": 5,
+     "entry": "2025-03-21",
+     "funding": -0.04675363999999999,
+     "net": 0.6341336525724816,
+     "stopped": false,
+     "token": "COMBO"
+    },
+    {
+     "announcement": 230166,
+     "days": 5,
+     "entry": "2025-03-21",
+     "funding": 0.0047484,
+     "net": 0.3314609208637703,
+     "stopped": false,
+     "token": "LINA"
+    },
+    {
+     "announcement": 226076,
+     "days": 3,
+     "entry": "2025-02-17",
+     "funding": 0.0599321,
+     "net": 0.17577497240397244,
+     "stopped": false,
+     "token": "AMB"
+    },
+    {
+     "announcement": 226076,
+     "days": 3,
+     "entry": "2025-02-17",
+     "funding": -0.017264659999999998,
+     "net": 0.00600150532403843,
+     "stopped": false,
+     "token": "STMX"
+    },
+    {
+     "announcement": 220874,
+     "days": 4,
+     "entry": "2024-12-18",
+     "funding": -0.0023327999999999995,
+     "net": -0.019689397123461846,
+     "stopped": false,
+     "token": "BLZ"
+    },
+    {
+     "announcement": 218253,
+     "days": 3,
+     "entry": "2024-11-26",
+     "funding": 0.0010628999999999999,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "KEY"
+    },
+    {
+     "announcement": 218253,
+     "days": 3,
+     "entry": "2024-11-26",
+     "funding": -0.01387163,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "REN"
+    },
+    {
+     "announcement": 215319,
+     "days": 5,
+     "entry": "2024-10-23",
+     "funding": -0.00511512,
+     "net": 0.48751783608769006,
+     "stopped": false,
+     "token": "UNFI"
+    },
+    {
+     "announcement": 207063,
+     "days": 5,
+     "entry": "2024-08-12",
+     "funding": -0.04473387999999999,
+     "net": -0.01805049236028133,
+     "stopped": false,
+     "token": "LOOM"
+    },
+    {
+     "announcement": 207063,
+     "days": 5,
+     "entry": "2024-08-12",
+     "funding": -0.00682366,
+     "net": 0.0851787184830678,
+     "stopped": false,
+     "token": "REEF"
+    },
+    {
+     "announcement": 204921,
+     "days": 5,
+     "entry": "2024-07-08",
+     "funding": -0.06506218,
+     "net": -0.32500000000000007,
+     "stopped": true,
+     "token": "BOND"
+    },
+    {
+     "announcement": 201912,
+     "days": 5,
+     "entry": "2024-06-03",
+     "funding": -0.01342985,
+     "net": 0.1314055820474539,
+     "stopped": false,
+     "token": "OMG"
+    },
+    {
+     "announcement": 201912,
+     "days": 5,
+     "entry": "2024-06-03",
+     "funding": -0.00733431,
+     "net": 0.12382713296062875,
+     "stopped": false,
+     "token": "WAVES"
+    },
+    {
+     "announcement": 201912,
+     "days": 5,
+     "entry": "2024-06-03",
+     "funding": -0.01142572,
+     "net": 0.12570739104498563,
+     "stopped": false,
+     "token": "XEM"
+    },
+    {
+     "announcement": 190856,
+     "days": 5,
+     "entry": "2024-02-06",
+     "funding": -0.00459985,
+     "net": -0.06422714660287399,
+     "stopped": false,
+     "token": "ANT"
+    },
+    {
+     "announcement": 190856,
+     "days": 5,
+     "entry": "2024-02-06",
+     "funding": -0.031370800000000004,
+     "net": -0.20448452482448454,
+     "stopped": false,
+     "token": "XMR"
+    },
+    {
+     "announcement": 153024,
+     "days": 2,
+     "entry": "2023-03-17",
+     "funding": -0.009568779999999999,
+     "net": 0.032720655749422074,
+     "stopped": false,
+     "token": "HNT"
+    }
+   ],
+   "trades": 63,
+   "verdict": "PROVISIONAL",
+   "worst_event": -0.32500000000000007
+  }
+ },
+ "t_bar": 2.822713881428936
+}

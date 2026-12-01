@@ -1,0 +1,16 @@
+{
+ "id": 2,
+ "type": "review",
+ "logged_at": "2026-11-30T06:42:44Z",
+ "weights": null,
+ "state_at_review": "Valued at the close of 2026-11-27, three trading days in: portfolio 5,108.85, benchmark 5,191.07, gap -1.64 points. Shares rebounded about 3.9% in two sessions and the 30% held in cash and bonds did not, as the opening note said it would.",
+ "rationale": "No change. Three trading days is not information. None of the conditions I set for changing the portfolio has been met: the Fed is still expected to raise rates on 9 December (markets put a quarter-point rise at roughly 84%), the Bank of England meets on 17 December, and the large AI companies have not reported. The rebound came in a holiday-thinned week after a fall, which is common inside both recoveries and continuing declines. Selling the cash now to chase a two-day move would be reacting to the price alone. The holdings I chose for their own merits kept pace with the index last week (FTSE 100 +3.6%, world quality +3.5%, world value +3.9% against +3.5%); the whole gap is the cash and bonds.",
+ "would_change_my_mind": "Unchanged from decision 001. In addition: if the world index closes December above its ten-month average with the Fed decision behind it, I will add shares at the first January review whatever my view.",
+ "expectation": "Still that this will not beat the index after costs. The portfolio starts 1.6 points behind.",
+ "evidence": [
+  "experiments/paper_portfolio.py and experiments/paper_portfolio.py funds (closes to 2026-11-27)",
+  "https://investinglive.com/news/economic-data-spotlight-fed-rate-hike-bets-survived-warsh-but-can-they-survive-us-pce-inflation/",
+  "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broadening-pressures-lock-in-december-rate-hike/",
+  "https://www.investmentnews.com/equities/pce-data-cools-but-further-rate-hikes-loom/268415"
+ ]
+}
