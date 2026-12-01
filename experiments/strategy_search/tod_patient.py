@@ -74,7 +74,7 @@ def download(raw: Path) -> None:
     raw.mkdir(parents=True, exist_ok=True)
     for symbol in RULES.values():
         with ThreadPoolExecutor(8) as ex:
-            parts = list(ex.map(lambda m: _month(symbol, m), MONTHS))
+            parts = list(ex.map(lambda m, s=symbol: _month(s, m), MONTHS))
         missing = [str(m) for m, p in zip(MONTHS, parts, strict=True) if p is None]
         df = pd.concat([p for p in parts if p is not None]).sort_index()
         df = df[~df.index.duplicated()]
