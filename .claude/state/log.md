@@ -4973,3 +4973,17 @@ Ref: #1281, #1285, #1270, #1271, #1269, #1286, #1287, #1288, #1289, #1127, #1260
 
 **Stated expectation.** No better than the index after costs. A 3-point lead in six months happens by luck about one time in four or five; money is only discussed after two consecutive AHEAD periods.
 - ΔP: none. ΔR: none taken (paper). C: one short session a week. E: `docs/research/paper_portfolio/`.
+
+## [D-2026-12-01-01] 2026-12-01 ~13:20 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 12:43 UTC, project thread: "Let's get back to the trading bot - I want to try a bit harder to find a way to make it profitable. What else can we test? Please do some thorough research and let's try some new ideas".
+
+**Result.** Five idea families that use information the earlier ~43 candidates never saw, each preregistered and pushed before its script existed, each with a design stage on data to 2024-12-31 and a shortlist rule. No candidate was shortlisted in any of them, so no exam was run and the 2025-01..2026-10 window stays at 18 candidates.
+1. **Selling weekly BTC/ETH options at real Deribit trade prices** (prereg `42f164a`; 1.11m trades, 260 Fridays 2020-24): straddle held -7.0%/yr, hedged daily -0.5%, strangle -10.6% at 15% target volatility. Premium 6.46% vs average move 6.46% (BTC), 7.61% vs 8.24% (ETH); implied 58.6 / 69.1 vs realised 65.5 / 83.0. BTC hedged alone +7.5%/yr, Sharpe 0.45 (not a candidate).
+2. **Crowd positioning on Binance futures** (prereg `f1092ce`, Amendment 1 `ab49ee6` after the first design run: ratios exist for coins other than BTC only from 2022, and "against the crowd" is long large / short small, so only size-neutral scores can be shortlisted): 20 candidates, none has fit Sharpe >= 0.7 and 2024 Sharpe >= 0.3. Aggressive-buying score has rank correlation 0.07 (t 3.6-4.0) with next week's return but earns Sharpe 0.42 / 0.22 after costs and funding.
+3. **Following Hyperliquid vaults by past record** (prereg `f1092ce`; 3,302 vaults incl. closed; 15 months to 2025-06): average eligible vault -45%/yr to depositors, hot hands -21%, steady record -45%, biggest -79%; persistence rank correlation 0.06 (t 1.4). Hot-hands figure is not robust to how withdrawals are treated; the others are.
+4. **Time of day and mood gauges** (prereg `1174d49`): buying 21:00 and selling 23:00 UTC earns 8.3 bp/day in BTC and 9.3 in ETH before costs (t about 3.5, replicating Quantpedia) and -13.9% / -11.8% a year after a 12 bp round trip. Fear and greed, stablecoin growth and MVRV timing: none passes; MVRV has three decisions in seven years.
+5. **Time of day with patient resting orders** (prereg `12c109d`, one-minute bars): all entries and exits fill resting; 4.2 bp/day after 4 bp fees, 14.5%/yr BTC, Sharpe 0.59 (0.7 needed), largest fall 34.5%; 7.7 bp/day before mid-2022 and 0.9 since.
+
+**Recommendation.** No build. About 70 candidates in the programme, none passes. The time-of-day effect is the only clearly real regularity found and it has faded to the size of the lowest retail fee. Forward tests already running (trend book, hedged LINK, Polymarket, paper portfolio) and the funding watcher are unchanged.
+- ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_*-results.md`.

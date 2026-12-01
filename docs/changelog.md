@@ -12,6 +12,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Five new idea families for the bot** (research; `docs/research/experiments/2026-12-01_*.md`,
+  `experiments/strategy_search/{options,positioning,vaults,quick_checks,tod_patient}.py`). Alex asked for new
+  ideas. Tested on data to 2024 with a shortlist rule each: selling weekly BTC/ETH options at real Deribit
+  prices (lost: premium no larger than the moves), ranking coins by Binance customers' positioning (nothing
+  holds in both 2022-23 and 2024 once coin size is removed), following Hyperliquid vaults by past record
+  (the average large vault lost 45% a year; records do not persist), time of day (8 bp a day before costs
+  between 21:00 and 23:00 UTC, 12 bp to trade; 4 bp with resting orders, Sharpe 0.59, faded since 2022),
+  and mood gauges for timing Bitcoin. Nothing shortlisted; the 2025-26 exam window was not used. No build.
 - **Paper portfolio managed by Claude** (research; `docs/research/experiments/2026-11-24_paper-portfolio-prereg.md`,
   `experiments/paper_portfolio.py`, `docs/research/paper_portfolio/`). Alex chose a six-month paper test of
   discretionary management: £5,000, 18 ordinary London-listed funds, weekly reviews, every decision pushed
