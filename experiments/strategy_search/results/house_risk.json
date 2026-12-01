@@ -1,0 +1,322 @@
+{
+ "annual_loss_rate": 0.05192188044628302,
+ "annual_loss_rate_deposit_weighted": 0.03985332402464609,
+ "annual_loss_rate_deposit_weighted_ignoring_returns": 0.04347254034562911,
+ "annual_loss_rate_ignoring_returns": 0.05610135512785816,
+ "by_year": {
+  "2021": {
+   "events": 1,
+   "protocol_years": 3.4166666666666665,
+   "sum_loss_fraction": 0.054031503284115816
+  },
+  "2022": {
+   "events": 3,
+   "protocol_years": 5.75,
+   "sum_loss_fraction": 2.001453846204815
+  },
+  "2023": {
+   "events": 3,
+   "protocol_years": 6.833333333333333,
+   "sum_loss_fraction": 0.057601538906873445
+  },
+  "2024": {
+   "events": 1,
+   "protocol_years": 19.083333333333332,
+   "sum_loss_fraction": 6.689178167937113e-05
+  },
+  "2025": {
+   "events": 2,
+   "protocol_years": 19.083333333333332,
+   "sum_loss_fraction": 0.022207871567670054
+  },
+  "2026": {
+   "events": 3,
+   "protocol_years": 12.916666666666666,
+   "sum_loss_fraction": 1.3477311615263323
+  }
+ },
+ "event_list": [
+  {
+   "age_years": 0.487337440109514,
+   "amount": 90000000.0,
+   "date": "2021-10-08",
+   "deposits_before": 1665694910.0,
+   "loss_fraction": 0.054031503284115816,
+   "loss_fraction_ignoring_returns": 0.054031503284115816,
+   "name": "Mirror",
+   "returned": 0.0,
+   "technique": "Improper Access Control"
+  },
+  {
+   "age_years": 1.0677618069815196,
+   "amount": 2000000.0,
+   "date": "2022-05-30",
+   "deposits_before": 286514.0,
+   "loss_fraction": 1.0,
+   "loss_fraction_ignoring_returns": 1.0,
+   "name": "Mirror",
+   "returned": 0.0,
+   "technique": "Improper Access Control"
+  },
+  {
+   "age_years": 0.999315537303217,
+   "amount": 565000.0,
+   "date": "2022-09-18",
+   "deposits_before": 388624325.0,
+   "loss_fraction": 0.0014538462048148942,
+   "loss_fraction_ignoring_returns": 0.0014538462048148942,
+   "name": "GMX V1 EVM",
+   "returned": 0.0,
+   "technique": "Stale Price Arbitrage"
+  },
+  {
+   "age_years": 1.5277207392197125,
+   "amount": 115000000.0,
+   "date": "2022-10-11",
+   "deposits_before": 109858802.0,
+   "loss_fraction": 1.0,
+   "loss_fraction_ignoring_returns": 1.0,
+   "name": "Mango Markets V3",
+   "returned": 0.0,
+   "technique": "Spot Price Manipulation"
+  },
+  {
+   "age_years": 0.3887748117727584,
+   "amount": 1100000.0,
+   "date": "2023-05-01",
+   "deposits_before": 41319117.0,
+   "loss_fraction": 0.026622059711488993,
+   "loss_fraction_ignoring_returns": 0.026622059711488993,
+   "name": "Level Perps",
+   "returned": 0.0,
+   "technique": "Reward Logic Flaw"
+  },
+  {
+   "age_years": 1.4401095140314852,
+   "amount": 200000.0,
+   "date": "2023-06-12",
+   "deposits_before": 26581648.0,
+   "loss_fraction": 0.007523987978472968,
+   "loss_fraction_ignoring_returns": 0.007523987978472968,
+   "name": "Keep3r Network",
+   "returned": 0.0,
+   "technique": "Weak Key Generation"
+  },
+  {
+   "age_years": 2.976043805612594,
+   "amount": 9000000.0,
+   "date": "2023-11-18",
+   "deposits_before": 383705458.0,
+   "loss_fraction": 0.023455491216911487,
+   "loss_fraction_ignoring_returns": 0.023455491216911487,
+   "name": "dYdX V3",
+   "returned": 0.0,
+   "technique": "Risk Parameter Abuse"
+  },
+  {
+   "age_years": 3.6413415468856947,
+   "amount": 31000.0,
+   "date": "2024-07-23",
+   "deposits_before": 463435107.0,
+   "loss_fraction": 6.689178167937113e-05,
+   "loss_fraction_ignoring_returns": 6.689178167937113e-05,
+   "name": "dYdX V3",
+   "returned": 0.0,
+   "technique": "DNS Hijack"
+  },
+  {
+   "age_years": 1.6646132785763177,
+   "amount": 7500000.0,
+   "date": "2025-04-14",
+   "deposits_before": 41532159.0,
+   "loss_fraction": 0.018058295500602315,
+   "loss_fraction_ignoring_returns": 0.18058295500602317,
+   "name": "KiloEx",
+   "returned": 6750000.0,
+   "technique": "Spot Price Manipulation"
+  },
+  {
+   "age_years": 3.8302532511978096,
+   "amount": 42000000.0,
+   "date": "2025-07-09",
+   "deposits_before": 481976946.0,
+   "loss_fraction": 0.004149576067067739,
+   "loss_fraction_ignoring_returns": 0.08714109740842252,
+   "name": "GMX V1 EVM",
+   "returned": 40000000.0,
+   "technique": "Reentrancy"
+  },
+  {
+   "age_years": 4.323066392881588,
+   "amount": 295000000.0,
+   "date": "2026-04-01",
+   "deposits_before": 323163292.0,
+   "loss_fraction": 0.9128512034095754,
+   "loss_fraction_ignoring_returns": 0.9128512034095754,
+   "name": "Drift Trade",
+   "returned": 0.0,
+   "technique": "Proxy Upgrade Hijack"
+  },
+  {
+   "age_years": 1.9274469541409993,
+   "amount": 23750000.0,
+   "date": "2026-07-15",
+   "deposits_before": 54612772.0,
+   "loss_fraction": 0.434879958116757,
+   "loss_fraction_ignoring_returns": 0.434879958116757,
+   "name": "Ostium",
+   "returned": 0.0,
+   "technique": "Private Key Compromised"
+  },
+  {
+   "age_years": 0.31211498973305957,
+   "amount": 2234391.0,
+   "date": "2026-11-10",
+   "deposits_before": 64101805.0,
+   "loss_fraction": 0.0,
+   "loss_fraction_ignoring_returns": 0.034856912375556354,
+   "name": "Arcus Perps",
+   "returned": 2234391.0,
+   "technique": "Withdrawal Logic Flaw"
+  }
+ ],
+ "events": 13,
+ "events_per_protocol_year": 0.19378881987577642,
+ "matched_but_not_at_risk": [
+  {
+   "amount": 14500000.0,
+   "date": "2022-05-11",
+   "deposits_before": 14124941.0,
+   "name": "Drift Trade",
+   "returned": 14500000.0,
+   "technique": "Risk Parameter Abuse"
+  },
+  {
+   "amount": 5500000.0,
+   "date": "2026-04-30",
+   "deposits_before": 8855395.0,
+   "name": "Wasabi Perps",
+   "returned": 0.0,
+   "technique": "Deployer Key Compromised"
+  },
+  {
+   "amount": 3440000.0,
+   "date": "2025-10-15",
+   "deposits_before": 3860690.0,
+   "name": "Typus Perp",
+   "returned": 0.0,
+   "technique": "Oracle Misconfiguration"
+  },
+  {
+   "amount": 1280000.0,
+   "date": "2026-10-10",
+   "deposits_before": NaN,
+   "name": "Papertrade",
+   "returned": 0.0,
+   "technique": "Spot Price Manipulation"
+  },
+  {
+   "amount": 1100000.0,
+   "date": "2023-12-27",
+   "deposits_before": 14080707.0,
+   "name": "Levana Perps",
+   "returned": 0.0,
+   "technique": "Stale Oracle Price"
+  },
+  {
+   "amount": 1035000.0,
+   "date": "2023-08-07",
+   "deposits_before": 1412412.0,
+   "name": "Cypher",
+   "returned": 0.0,
+   "technique": "Spot Price Manipulation"
+  },
+  {
+   "amount": 960000.0,
+   "date": "2025-12-14",
+   "deposits_before": 290566.0,
+   "name": "Mars Perps",
+   "returned": 0.0,
+   "technique": "Funding Rate Arbitrage"
+  },
+  {
+   "amount": 900000.0,
+   "date": "2023-07-24",
+   "deposits_before": NaN,
+   "name": "Palmswap",
+   "returned": 0.0,
+   "technique": "Incorrect Share Accounting"
+  },
+  {
+   "amount": 673012.0,
+   "date": "2026-08-03",
+   "deposits_before": 16204473.0,
+   "name": "RISEx",
+   "returned": 0.0,
+   "technique": "Improper Access Control"
+  },
+  {
+   "amount": 401000.0,
+   "date": "2026-02-19",
+   "deposits_before": 20303.0,
+   "name": "Velar Perps",
+   "returned": 0.0,
+   "technique": "Predictable Oracle Update"
+  },
+  {
+   "amount": 395000.0,
+   "date": "2026-01-10",
+   "deposits_before": 619422.0,
+   "name": "FutureSwap",
+   "returned": 0.0,
+   "technique": "Withdrawal Logic Flaw"
+  },
+  {
+   "amount": 355000.0,
+   "date": "2025-03-30",
+   "deposits_before": 362543.0,
+   "name": "SIR",
+   "returned": 0.0,
+   "technique": "Proxy Upgrade Hijack"
+  },
+  {
+   "amount": 300000.0,
+   "date": "2025-05-26",
+   "deposits_before": 534652.0,
+   "name": "Dexodus Finance",
+   "returned": 300000.0,
+   "technique": "Stale Oracle Price"
+  },
+  {
+   "amount": 270000.0,
+   "date": "2025-12-16",
+   "deposits_before": 1181344.0,
+   "name": "FutureSwap",
+   "returned": 0.0,
+   "technique": "Flashloan Governance Attack"
+  },
+  {
+   "amount": 191929.0,
+   "date": "2026-09-25",
+   "deposits_before": 184798.0,
+   "name": "Demex Perp",
+   "returned": 0.0,
+   "technique": "Cross-Chain Message Spoofing"
+  }
+ ],
+ "older": {
+  "annual_loss_rate": 0.044259913528246306,
+  "events": 4,
+  "protocol_years": 21.25
+ },
+ "protocol_years_at_risk": 67.08333333333333,
+ "universe": {
+  "families_ever_at_risk": 61,
+  "families_with_history": 358
+ },
+ "young": {
+  "annual_loss_rate": 0.055474246926463675,
+  "events": 9,
+  "protocol_years": 45.833333333333336
+ }
+}
