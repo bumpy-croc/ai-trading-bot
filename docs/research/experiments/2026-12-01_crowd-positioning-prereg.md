@@ -74,3 +74,17 @@ The bot stays paused in every case.
 - **The data is one exchange's customers**, as that exchange chooses to count them. Each account counts once whatever its size.
 - **Not blind.** The author knows that small coins fell about 70% against a 17% fall in BTC in 2025-26, and that market-neutral rules that happened to be short small coins did well there for that reason alone. A rule whose short side is persistently the smaller coins will be flagged in the results.
 - **Determinism**: each stage is run twice; outputs must match.
+
+## Amendment 1 (2026-12-01, after the first design run, before any exam)
+
+Written after seeing the design output of the ten candidates as specified above (file `positioning_design.json` at this commit's parent run; summarised in the results file). Two things in that output make the test as written uninformative. Both changes below tighten the test. Nothing in the exam window has been computed.
+
+**What the first run showed.**
+
+1. **The data starts later than section 2 says.** Binance's archive has positioning files from September 2020, but before December 2021 the ratios are filled in for BTC only. For other coins the account ratio (A) and open interest start in early 2022, aggressive buying (K) in mid-2022, and the large-trader ratio (TP) in 2023. Every candidate therefore held nothing until 2022, and the fit-period figures were diluted by fifteen empty months (which also count against a Sharpe ratio measured over idle dollars).
+2. **The two best candidates are a bet on large coins against small ones.** C1− (fit Sharpe 0.46, validation 0.38 as first run) is long coins of average liquidity rank 12.6 and short coins of average rank 17.3; C3+ is 12.2 against 18.3. Small-coin accounts are always more one-sidedly long, so ranking by the crowd's lean ranks by size. Section 7 said such a rule would be flagged. The author knows large coins beat small ones by a wide margin in 2025-26, so sending these to the exam would test nothing about positioning, and "BTC against smaller coins" was already tested on 2020-11-10.
+
+**Changes.**
+
+- **Fit period**: for each candidate, from the first day it holds a position to 2023-12-31. A candidate with less than 52 weeks of fit period is reported as not testable and cannot be shortlisted. Validation (2024), the thresholds and the exam are unchanged.
+- **Size-neutral scores**: each Monday, each score is replaced by what is left of it after removing the part explained by the coin's liquidity (the residual of a straight-line fit of the score on the logarithm of the coin's trailing 30-day median traded value, across the universe coins that day). The ten candidates are rerun in this form (C1n+ ... C5n−). **Only size-neutral candidates can be shortlisted.** The figures for the original forms are reported for the record with the corrected fit period and go no further.
