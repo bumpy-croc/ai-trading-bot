@@ -4987,3 +4987,17 @@ Ref: #1281, #1285, #1270, #1271, #1269, #1286, #1287, #1288, #1289, #1127, #1260
 
 **Recommendation.** No build. About 70 candidates in the programme, none passes. The time-of-day effect is the only clearly real regularity found and it has faded to the size of the lowest retail fee. Forward tests already running (trend book, hedged LINK, Polymarket, paper portfolio) and the funding watcher are unchanged.
 - ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_*-results.md`.
+
+## [D-2026-12-01-02] 2026-12-01 ~15:10 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 12:43 UTC, project thread: "Let's get back to the trading bot - I want to try a bit harder to find a way to make it profitable. What else can we test? Please do some thorough research and let's try some new ideas". A decision card offering this round was posted at about 13:20 UTC with this option recommended and was unanswered when the round finished; the round used only reversible research steps. Window rule: Alex, 2026-11-24 10:44 UTC, "Yes, stricter bar, paper first".
+
+**Result.** Prereg `docs/research/experiments/2026-12-01_last-round-three-leads-prereg.md` (commit `d3901f7`, before any of the three was coded). Three follow-ups to the leads left by [D-2026-12-01-01]; three candidates used the 2025-01..2026-10 window, which has now faced 21 (bar t 2.82).
+1. **One-month BTC options sold and hedged daily (MB)**: design 2020-24 9.4%/yr, Sharpe 0.70, positive all five years, shortlisted (ETH and the mix were not). Exam, one look: 7.7%/yr, volatility 8.1%, t 1.29, largest fall 5.8%, 2025 +11.1%, 2026 +3.1%. **FAIL** (under 10% a year). Nearest miss of the programme.
+2. **Daily buying pressure (B7, B3, B1)**: 3-day score Sharpe 1.10 before costs, costs 17% a year; 7-day score fit 0.89, 2024 -0.91. Nothing shortlisted. H0, exam not run.
+3. **Delisting announcements** (63 coin-events, 25 announcements, 2023-01..2026-10, no design stage, one look): **short (N-) PROVISIONAL**: +5.6% per event after costs, 60% profitable, 19 stopped out, clustered t 0.84; account 2025-26 +18.2%/yr, largest fall 12.3%, 2025 +20.8%, 2026 +12.5%, 2024 -3.2%. **Long (N+) FAIL**: account -21.9%/yr, fall 50.3%. Labelled non-preregistered sensitivity: the short's profit disappears with a 15% stop or a 3-day hold, and the mean is +0.9% per event without the three best announcements.
+
+**Action.** Forward paper record of N- fixed in the results file: rule frozen at `93bd976`, entries from 2026-10-25, scored once on 2027-05-26 (alive = at least 15 events, mean positive with 2% and 10% stop slip, account positive). No money, nothing built into the bot.
+
+**Recommendation.** No build. The search on free historical data is complete: about 75 preregistered candidates, none passes. Forward records running: trend book, hedged LINK, Polymarket, paper portfolio, delisting short; funding watcher unchanged. The bot stays paused.
+- ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_last-round-three-leads-results.md`.

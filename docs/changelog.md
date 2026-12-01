@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Last round on past data: three leads** (research; `docs/research/experiments/2026-12-01_last-round-three-leads-*.md`,
+  `experiments/strategy_search/{options,positioning,listing_news}.py`). Selling one-month Bitcoin options and
+  hedging daily made 7.7% a year in 2025-26 (10% needed; positive every year 2020-26; fails). Daily buying
+  pressure costs more to trade than it earns. Shorting coins Binance announces it will delist made 18% a year
+  on the account in 2025-26 but on 63 events with weak statistics: provisional, forward paper record only,
+  scored 2027-05-26. Buying them for a bounce loses. The search on free historical data is complete. No build.
 - **Five new idea families for the bot** (research; `docs/research/experiments/2026-12-01_*.md`,
   `experiments/strategy_search/{options,positioning,vaults,quick_checks,tod_patient}.py`). Alex asked for new
   ideas. Tested on data to 2024 with a shortlist rule each: selling weekly BTC/ETH options at real Deribit
