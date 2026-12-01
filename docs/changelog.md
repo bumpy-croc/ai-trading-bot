@@ -12,6 +12,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Being the house, and time of day at zero fees** (research; `docs/research/experiments/2026-12-01_house-vaults-*.md`,
+  `2026-12-01_zero-fee-time-of-day-*.md`, `experiments/strategy_search/{house,zero_fee}.py`). After Alex asked
+  for more, online research found futures venues that charge retail accounts no fee. Re-costed there, the
+  Bitcoin time-of-day rule made 8% a year in 2025-26 (+24% in 2025, -7% in 2026): fails. A hedged basket of
+  three venue liquidity pools (JLP, GMX GM, HLP) made 12.8% a year in 2025-26 with a largest fall of 1.4%:
+  the first candidate to pass its preregistered test. It is pay for exploit risk and its pace since April
+  2026 is about 6% a year. Forward paper record from 2026-11-01, verdict 2027-05-26. No money, no build.
 - **Last round on past data: three leads** (research; `docs/research/experiments/2026-12-01_last-round-three-leads-*.md`,
   `experiments/strategy_search/{options,positioning,listing_news}.py`). Selling one-month Bitcoin options and
   hedging daily made 7.7% a year in 2025-26 (10% needed; positive every year 2020-26; fails). Daily buying

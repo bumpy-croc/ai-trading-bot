@@ -5001,3 +5001,16 @@ Ref: #1281, #1285, #1270, #1271, #1269, #1286, #1287, #1288, #1289, #1127, #1260
 
 **Recommendation.** No build. The search on free historical data is complete: about 75 preregistered candidates, none passes. Forward records running: trend book, hedged LINK, Polymarket, paper portfolio, delisting short; funding watcher unchanged. The bot stays paused.
 - ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_last-round-three-leads-results.md`.
+
+## [D-2026-12-01-03] 2026-12-01 ~16:40 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 15:20 UTC, project thread: "Try harder"; 15:21 UTC: "Think outside the box, Do actual research online. Think like an expert trader". Sent after [D-2026-12-01-02] reported the search on past data complete; that statement is withdrawn at his instruction. Window rule: Alex, 2026-11-24 10:44 UTC, "Yes, stricter bar, paper first".
+
+**Result.** Online research (sources in the zero-fee results file), then two preregistered tests. The 2025-01..2026-10 window has now faced 23 candidates.
+1. **Time of day on a zero-fee venue** (prereg `31e1751`). Lighter charges retail accounts no fee on perpetuals (300 ms taker delay); measured cost of taking $5,000 of BTC is under 1 bp. At 1 bp a side the BTC 21:00-23:00 UTC rule made 22.6%/yr in 2020-24 (Sharpe 1.03) and was shortlisted. Exam, one look: 8.0%/yr, t 0.53, largest fall 11.7%, 2025 +24.3%, 2026 -7.3%. **FAIL**. A rising-market effect.
+2. **Being the house: hedged liquidity pools** (prereg `04932d3`). Hedged JLP, hedged GMX GM pools and HLP qualified on data to 2024; their equal-weight basket HB was the one exam candidate. Exam, one look: **12.8%/yr, largest fall 1.4%, 2025 +16.4%, 2026 +7.1%, monthly t 2.91 against 2.85. PASS**, the first of the programme. Set beside it as the prereg required: the pace since April 2026 is about 6%/yr; the decisive risk (a pool or venue being drained: Drift April 2026, GMX v1 July 2025, Lighter November 2026) is not in the data; one member lost once turns the result to about -10%/yr; on the two members not seen before, t is 2.77.
+
+**Action.** Forward paper record of HB fixed in its results file: `house.py` at `d8674c2`, from 2026-11-01, interim 2027-02-08, verdict 2027-05-26 (holds = pace at least 7%/yr, fall at most 5%, no member loss event). No money deposited anywhere. A decision card asks Alex what follows.
+
+**Recommendation.** No live build and no deposit on this evidence. HB is pay for carrying exploit risk and the pay is currently low; it is nonetheless the first candidate with a mechanism, an out-of-sample record and capacity for a small account. The bot stays paused.
+- ΔP: none yet. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_house-vaults-results.md`, `2026-12-01_zero-fee-time-of-day-results.md`.
