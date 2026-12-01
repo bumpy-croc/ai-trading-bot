@@ -234,14 +234,13 @@ def design(raw: Path) -> None:
     (RESULTS / "quick_design.json").write_text(json.dumps(out, indent=1, sort_keys=True))
     (RESULTS / "quick_shortlist.json").write_text(json.dumps({"shortlist": short}, indent=1))
     for k, v in out["time_of_day"].items():
+        a, b = v["after_12bp"], v["after_4bp"]
         print(
-            k,
-            v["symbol"],
-            "gross bp/day %.2f" % v["average_gross_bp_a_day"],
-            "gross sharpe %.2f" % v["before_costs"]["sharpe_rf0"],
+            f"{k} {v['symbol']} gross {v['average_gross_bp_a_day']:.2f} bp/day, gross sharpe {v['before_costs']['sharpe_rf0']:.2f}"
         )
-        print("   after 12bp: sharpe %.2f cagr %.1f%%" % (v["after_12bp"]["sharpe"], 100 * v["after_12bp"]["cagr"]))
-        print("   after 4bp: sharpe %.2f cagr %.1f%%" % (v["after_4bp"]["sharpe"], 100 * v["after_4bp"]["cagr"]))
+        print(
+            f"   after 12bp: sharpe {a['sharpe']:.2f} cagr {a['cagr']:.1%}; after 4bp: sharpe {b['sharpe']:.2f} cagr {b['cagr']:.1%}"
+        )
         print("   halves", v["half_sum_after_12bp"], "hours beyond 2:", v["hours_beyond_2"], v["qualifies"])
         print(
             "   by hour (all):", {h: (round(x["mean_bp"], 1), round(x["t"], 1)) for h, x in v["hours"]["all"].items()}
