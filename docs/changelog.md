@@ -183,6 +183,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   type error.
 
 ### Fixed
+- **keras pinned to 3.15.1** (`requirements.txt`, #1329). keras 3.16.0, pulled in unpinned by tensorflow 2.19.0, passes
+  `copy=None` to `np.array`, which numpy 1.26.4 rejects, so `model.fit` failed at the first epoch end with
+  `ReduceLROnPlateau` and `unit-tests (1)` went red. The live bot image (`requirements-server.txt`) was never affected.
 - **Restart adopts OPEN positions only after exchange verification** (#683). In live mode
   `carry_forward_open_positions` now checks every OPEN DB row for the traded symbol, strategy
   and mode, in the current session or any ended session, against the exchange before loading it
