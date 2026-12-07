@@ -1,20 +1,20 @@
 {
  "status": "running",
  "start_close": "2026-11-25",
- "as_of_close": "2026-11-27",
+ "as_of_close": "2026-12-04",
  "end_close": "2027-05-26",
- "trading_days": 3,
- "portfolio_value": 5108.85,
- "benchmark_value": 5191.07,
- "mix_60_40_value": 5109.94,
- "cash_fund_value": 4997.97,
- "portfolio_return": 0.02177,
- "benchmark_return": 0.03821,
- "gap_points": -1.64,
- "portfolio_largest_fall": 0.0,
- "benchmark_largest_fall": 0.0,
+ "trading_days": 8,
+ "portfolio_value": 5176.12,
+ "benchmark_value": 5289.49,
+ "mix_60_40_value": 5167.44,
+ "cash_fund_value": 5000.94,
+ "portfolio_return": 0.03522,
+ "benchmark_return": 0.0579,
+ "gap_points": -2.27,
+ "portfolio_largest_fall": 0.00359,
+ "benchmark_largest_fall": 0.01123,
  "weekly_gap_tstat": null,
- "weeks": 0,
+ "weeks": 1,
  "stop_rule_hit": false,
  "trading_costs": 5.0,
  "decisions": [
@@ -36,20 +36,29 @@
     "IGLS": 0.1,
     "IBTM": 0.05
    }
+  },
+  {
+   "id": 2,
+   "file": "002_2026-11-30.json",
+   "logged_at": "2026-11-30T06:42:44Z",
+   "filled_at_close_of": "2026-11-30",
+   "change": false,
+   "traded": 0.0,
+   "cost": 0.0
   }
  ],
  "pending": [
-  "002_2026-11-30.json"
+  "003_2026-12-07.json"
  ],
  "current_weights": {
-  "CSH2": 0.1467,
-  "IBTM": 0.0484,
-  "IGLS": 0.0977,
-  "IWFQ": 0.1511,
-  "IWFV": 0.0816,
-  "VERG": 0.0702,
-  "VUAG": 0.2537,
-  "VUKG": 0.1506,
+  "CSH2": 0.1449,
+  "IBTM": 0.048,
+  "IGLS": 0.0965,
+  "IWFQ": 0.1503,
+  "IWFV": 0.0833,
+  "VERG": 0.0704,
+  "VUAG": 0.254,
+  "VUKG": 0.1526,
   "uninvested": 0.0
  },
  "verdict": null,
@@ -74,6 +83,41 @@
    "benchmark": 5191.07,
    "mix_60_40": 5109.94,
    "cash_fund": 4997.97
+  },
+  {
+   "day": "2026-11-30",
+   "portfolio": 5136.01,
+   "benchmark": 5259.44,
+   "mix_60_40": 5149.03,
+   "cash_fund": 4996.98
+  },
+  {
+   "day": "2026-12-01",
+   "portfolio": 5167.24,
+   "benchmark": 5315.03,
+   "mix_60_40": 5175.43,
+   "cash_fund": 4997.97
+  },
+  {
+   "day": "2026-12-02",
+   "portfolio": 5184.65,
+   "benchmark": 5321.04,
+   "mix_60_40": 5180.19,
+   "cash_fund": 4997.97
+  },
+  {
+   "day": "2026-12-03",
+   "portfolio": 5194.78,
+   "benchmark": 5349.59,
+   "mix_60_40": 5196.16,
+   "cash_fund": 4999.95
+  },
+  {
+   "day": "2026-12-04",
+   "portfolio": 5176.12,
+   "benchmark": 5289.49,
+   "mix_60_40": 5167.44,
+   "cash_fund": 5000.94
   }
  ]
 }
