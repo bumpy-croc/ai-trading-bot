@@ -1,0 +1,77 @@
+{
+ "books": {
+  "B0": {
+   "gross": 0.29867121,
+   "leverage": 0.29867121,
+   "net": -0.27762929,
+   "weights": {
+    "1000PEPEUSDT": -0.00348369,
+    "AAVEUSDT": -0.01242054,
+    "ADAUSDT": -0.01605041,
+    "AKEUSDT": -0.00096496,
+    "AVAXUSDT": -0.01459228,
+    "BCHUSDT": -0.01275879,
+    "BLESSUSDT": 0.00264544,
+    "BNBUSDT": -0.0154514,
+    "BTCUSDT": -0.01644501,
+    "BTWUSDT": 0.00407984,
+    "DOGEUSDT": -0.01397035,
+    "ENAUSDT": -0.00425364,
+    "ETHUSDT": -0.01683384,
+    "EVAAUSDT": -0.00120257,
+    "FILUSDT": -0.01304367,
+    "HYPEUSDT": -0.00517771,
+    "INJUSDT": -0.0034955,
+    "LINKUSDT": -0.01774549,
+    "NEARUSDT": -0.00393963,
+    "PIEVERSEUSDT": 0.00379568,
+    "PUMPUSDT": -0.01130843,
+    "SOLUSDT": -0.01481201,
+    "SUIUSDT": -0.01516402,
+    "TAOUSDT": -0.01281771,
+    "TRUMPUSDT": -0.0104961,
+    "UNIUSDT": -0.01169139,
+    "WLDUSDT": -0.01247552,
+    "XMRUSDT": -0.00847031,
+    "XRPUSDT": -0.01624746,
+    "ZECUSDT": -0.00283782
+   }
+  }
+ },
+ "code": {
+  "git_sha": "3c4509c53c4e806b802973b57bf18e06f88e4227",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+ },
+ "data_day": "2026-12-07",
+ "fill": "the close of the next UTC day",
+ "history_days": 420,
+ "missing_candles_carried_forward": 5,
+ "perps_previous_day": 767,
+ "perps_with_data": 767,
+ "recorded_at": "2026-12-08T21:58:46Z",
+ "signal_day": true,
+ "symbols_in_archive": 933,
+ "universe_filter": {
+  "excluded_beyond_committed_list": [
+   "AMDLUSDT",
+   "ANTUSDT",
+   "ARTYUSDT",
+   "ASEUSDT",
+   "CCJUSDT",
+   "ETNUSDT",
+   "FOXCONNUSDT",
+   "FRHCUSDT",
+   "HK1888USDT",
+   "IBITUSDT",
+   "IGVUSDT",
+   "JNJUSDT",
+   "MEDIATEKUSDT",
+   "NIOUSDT",
+   "NUUSDT",
+   "SOXXUSDT",
+   "XIAOMIUSDT"
+  ],
+  "source": "exchange"
+ }
+}
