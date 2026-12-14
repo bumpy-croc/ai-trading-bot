@@ -1,0 +1,18 @@
+{
+ "id": 4,
+ "type": "review",
+ "logged_at": "2026-12-14T06:43:16Z",
+ "weights": null,
+ "state_at_review": "Valued at the close of 2026-12-11, twelve trading days in: portfolio 5,105.81, benchmark 5,174.55, gap -1.37 points (it was -2.27 a week ago). Decision 003 filled at the 2026-12-07 close: 810.65 traded, cost 0.81. The world index fund fell 2.2% in the week and the portfolio fell about 1.4%; the cash, gilts and US Treasuries (+1.6% in the week) did what they are there for. Largest fall so far: portfolio 1.71%, benchmark 3.27%.",
+ "rationale": "No change. The Fed raised rates a quarter point on 9 December to 4.00-4.25%, unanimously, and its new projections imply two more rises in 2027, with eight of eighteen officials projecting three. That is a firmer path than the weak payrolls report had suggested, and shares fell after it. Last week I added 8 points of shares on a condition met at the November month end; that addition has cost a little so far. I am not reversing it a week later. My conditions for moving back are written against the December month-end close, not a mid-month reading, and I said so before the fall. Mid-month the reading is against me: the world index fund is at 137.76 against a ten-month average of about 138.7 (month-end closes March to November plus the latest price), 0.7% below. If it ends December there, the rule I set in decision 003 takes the portfolio back to 70% shares or lower at the 4 January review, and I will follow it. Trading on the same signal twice in two weeks in opposite directions would be paying costs to follow noise around a line the price is sitting on. The mix inside the shares is doing what was intended: FTSE 100 -1.7% and world value -1.7% in the week against -2.2% for the index, and nothing held is in the worst-hit areas (world momentum -3.0%, Japan -2.9%). The Bank of England decides on Thursday 17 December.",
+ "would_change_my_mind": "Unchanged from decision 003, both judged on the December month-end close of the world index fund against its ten-month average and acted on at the 4 January review: above it, add shares; below it, back to 70% shares or lower. Before then I would only act on something that is not a price move: stress in credit tied to AI borrowing, or a restatement at one of the large AI companies, would take shares down at the next review without waiting for month end.",
+ "expectation": "Still that this will not beat the index after costs. The portfolio is 1.4 points behind after twelve trading days, and the gap has moved by about a point in each of the last two weeks, in opposite directions, which is what a portfolio with a fifth less in shares does when the market swings.",
+ "evidence": [
+  "experiments/paper_portfolio.py and experiments/paper_portfolio.py funds (closes to 2026-12-11)",
+  "VWRP adjusted closes from Yahoo: month ends 2026-03 to 2026-11 and the 2026-12-11 close of 137.76; ten-value average 138.74",
+  "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "https://www.schwab.com/learn/story/fomc-meeting",
+  "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/",
+  "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+ ]
+}
