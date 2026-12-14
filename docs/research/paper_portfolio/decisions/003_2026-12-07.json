@@ -1,0 +1,30 @@
+{
+ "id": 3,
+ "type": "review",
+ "logged_at": "2026-12-07T06:43:52Z",
+ "weights": {
+  "VUAG": 0.25,
+  "IWFQ": 0.17,
+  "VUKG": 0.18,
+  "IWFV": 0.11,
+  "VERG": 0.07,
+  "CSH2": 0.07,
+  "IGLS": 0.1,
+  "IBTM": 0.05
+ },
+ "state_at_review": "Valued at the close of 2026-12-04, seven trading days in: portfolio 5,176.12, benchmark 5,289.49, gap -2.27 points. The whole gap is still the 30% held in cash and bonds while shares rebounded. The London close on Friday came before most of a sharp fall in US technology shares (S&P 500 -1.5%, Nasdaq -2.4% on the day), so Monday's prices will start lower and the gap will probably narrow a little.",
+ "correction_to_002": "Decision 002 said that none of my conditions for changing the portfolio had been met. That sentence was written before I had read the ten-month-average check, which at the time showed the world index fund at 138.2 against an average of 137.94 on an incomplete November. 002 stays as it was written. Judged on the completed month: the fund closed November at 140.02 against a ten-month average of 138.12 (month-end closes, February to November). The condition in decision 001, 'add shares if the world index recovers above its ten-month average', was met, by 1.4%.",
+ "rationale": "A small step into shares: cash goes from 15% to 7% and shares from 70% to 78%. I set a condition in the opening decision and it was met at the November month end, so I act on it; ignoring my own stated conditions when they become inconvenient would make the record worthless. A second condition is partly met: US payrolls fell by 6,000 in November against 90,000 expected, which weakens the case for a run of Fed rises, though a quarter-point rise on Wednesday 9 December is still priced. I act on half, not all, for three reasons. The margin over the average is thin and Friday's US fall has probably used most of it. The Fed decides on Wednesday and US inflation data follow on Thursday. And Friday brought a new worry about the AI trade (a report that Nvidia was delaying its quarterly filing; US technology -3.8% on the day), which is the risk this portfolio was built to carry less of. So the 8 points go to the parts of the market that do not depend on it: FTSE 100 (15 to 18; at a high, +16.7% over twelve months), world value (8 to 11) and world quality (15 to 17). The S&P 500 holding stays at 25%: my condition for cutting the US underweight is that the large AI companies' results and guidance hold up, and Friday's news points the other way. Bonds are unchanged.",
+ "differences_from_index": "About 22 points less in shares; about 20 points less in the US; about 16 points more in the UK; nothing direct in emerging markets or Japan; 22% in cash and bonds where the index has none.",
+ "would_change_my_mind": "The rule from decision 002 stands: if the world index fund closes December above its ten-month average with the Fed decision behind it, I add shares at the first January review whatever my view. Cut the US underweight if the large AI companies' results and guidance hold up and the Nvidia filing question is resolved without a restatement. Go back to 70% shares or lower if the fund closes December below its ten-month average, or if credit tied to AI borrowing shows stress. Reconsider gold once it stops falling against rising rates (it rose 4.3% last week but is 27% off its high).",
+ "expectation": "Still that this will not beat the index after costs. The portfolio is 2.3 points behind after seven trading days. Adding shares after a rebound risks buying back higher what I chose not to hold lower; that is the cost of having started cautious, and it is already in the gap.",
+ "evidence": [
+  "experiments/paper_portfolio.py and experiments/paper_portfolio.py funds (closes to 2026-12-04)",
+  "VWRP month-end adjusted closes from Yahoo, 2026-02 to 2026-11: average 138.12, November close 140.02",
+  "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
+  "https://www.marketpulse.com/markets/us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/",
+  "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
+  "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/",
+  "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-november-2026"
+ ]
+}
