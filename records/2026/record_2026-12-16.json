@@ -1,0 +1,43 @@
+{
+ "books": {},
+ "code": {
+  "git_sha": "3c4509c53c4e806b802973b57bf18e06f88e4227",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+ },
+ "data_day": "2026-12-16",
+ "fill": "the close of the next UTC day",
+ "history_days": 420,
+ "missing_candles_carried_forward": 5,
+ "perps_previous_day": 769,
+ "perps_with_data": 769,
+ "recorded_at": "2026-12-17T16:43:08Z",
+ "signal_day": false,
+ "symbols_in_archive": 937,
+ "universe_filter": {
+  "excluded_beyond_committed_list": [
+   "AMDLUSDT",
+   "ANDDUSDT",
+   "ANTUSDT",
+   "ANUUUSDT",
+   "ARTYUSDT",
+   "ASEUSDT",
+   "CCJUSDT",
+   "DAMDUSDT",
+   "ETNUSDT",
+   "FOXCONNUSDT",
+   "FRHCUSDT",
+   "HK1888USDT",
+   "IBITUSDT",
+   "IGVUSDT",
+   "JNJUSDT",
+   "MEDIATEKUSDT",
+   "NIOUSDT",
+   "NUUSDT",
+   "NVDUSDT",
+   "SOXXUSDT",
+   "XIAOMIUSDT"
+  ],
+  "source": "exchange"
+ }
+}
