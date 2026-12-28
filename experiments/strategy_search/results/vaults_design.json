@@ -1,0 +1,902 @@
+{
+ "months": [
+  {
+   "average_days_held": 26.266725219080687,
+   "bottom_decile_gross": -0.4554466610569939,
+   "date": "2024-03-31",
+   "eligible": 28,
+   "names": {
+    "V1": [
+     "100x degen Vault",
+     "Citadel",
+     "yc-test",
+     "betterest",
+     "DWF Labs Test",
+     "TraderTur",
+     "Puggy",
+     "fiag",
+     "Renaissance Technologies",
+     "Riksbanken"
+    ],
+    "V2": [
+     "CryptoZer0_",
+     "down bad capital ",
+     "Hyperliquidity Trader (HLT)",
+     "Liquidator",
+     "Fried Chicken Enjoyooor"
+    ],
+    "V3": [
+     "100x degen Vault",
+     "outpxce [friendtech]",
+     "basedape ",
+     "Fried Chicken Enjoyooor",
+     "Hyperliquidity Trader (HLT)",
+     "DWF Labs Test",
+     "degen999",
+     "Heng Ong Huat",
+     "Sifu",
+     "ah mierda"
+    ]
+   },
+   "persistence": 0.04242944238473443,
+   "returns": {
+    "V0": -0.30656723910298017,
+    "V1": -0.32001058314159553,
+    "V2": -0.384911727518507,
+    "V3": -0.5050879236817131
+   },
+   "top_decile_gross": -0.05161498447851304,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 37.961408589716605,
+   "bottom_decile_gross": 0.18574971757949246,
+   "date": "2024-04-30",
+   "eligible": 33,
+   "names": {
+    "V1": [
+     "I Don't Know What I'm Doing",
+     "outpxce [friendtech]",
+     "yc-test",
+     "Renaissance Technologies",
+     "basedape ",
+     "Shyguy Vault",
+     "22Cap",
+     "Crypto Vikings ",
+     "TraderTur",
+     "fhd"
+    ],
+    "V2": [
+     "CryptoZer0_",
+     "p1no Strategy",
+     "\u6eda\u96ea\u7403\uff08\u4e09\u6212\uff09",
+     "Renaissance Technologies",
+     "Liquidator",
+     "Hyperliquidity Trader (HLT)",
+     "Fried Chicken Enjoyooor"
+    ],
+    "V3": [
+     "I Don't Know What I'm Doing",
+     "MoonMath",
+     "Crypto Vikings ",
+     "outpxce [friendtech]",
+     "100x degen Vault",
+     "basedape ",
+     "DWF Labs Test",
+     "Fried Chicken Enjoyooor",
+     "Hyperliquidity Trader (HLT)",
+     "Puggy"
+    ]
+   },
+   "persistence": 0.19692411665645113,
+   "returns": {
+    "V0": 0.07375596517591329,
+    "V1": 0.26552252910611296,
+    "V2": 0.1906284602753164,
+    "V3": 0.11569143003529261
+   },
+   "top_decile_gross": 0.23371566916830885,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 27.478043452461606,
+   "bottom_decile_gross": -0.23086761398458247,
+   "date": "2024-05-31",
+   "eligible": 41,
+   "names": {
+    "V1": [
+     "Citadel",
+     "yc-test",
+     "8483",
+     "Renaissance Technologies",
+     "Living La Vida Crypto",
+     "coast escape shell",
+     "Shyguy Vault",
+     "stops are for buses",
+     "22Cap",
+     "TraderTur"
+    ],
+    "V2": [
+     "22Cap",
+     "CryptoZer0_",
+     "DWF Labs Test",
+     "Citadel",
+     "4203",
+     "p1no Strategy",
+     "Renaissance Technologies",
+     "ah mierda",
+     "Liquidator",
+     "Fried Chicken Enjoyooor"
+    ],
+    "V3": [
+     "MoonMath",
+     "outpxce [friendtech]",
+     "Crypto Vikings ",
+     "Short Stop Longing Top",
+     "Fried Chicken Enjoyooor",
+     "basedape ",
+     "8483",
+     "High Risk Low Return",
+     "JustRightDegen Inc",
+     "DWF Labs Test"
+    ]
+   },
+   "persistence": 0.13149374676980308,
+   "returns": {
+    "V0": -0.277139815367447,
+    "V1": -0.2621057089290147,
+    "V2": -0.16552332204961492,
+    "V3": -0.6427477290900581
+   },
+   "top_decile_gross": -0.010169491123865199,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 27.637091719491927,
+   "bottom_decile_gross": -0.5380344606874974,
+   "date": "2024-06-30",
+   "eligible": 39,
+   "names": {
+    "V1": [
+     "ah mierda",
+     "Mahamor",
+     "Low Neuroticism Fund",
+     "Alabama Research ",
+     "Renaissance Technologies",
+     "coast escape shell",
+     "Shyguy Vault",
+     "8483",
+     "yc-test",
+     "p1no Strategy"
+    ],
+    "V2": [
+     "yc-test",
+     "4203",
+     "p1no Strategy",
+     "22Cap",
+     "TraderTur",
+     "Low Neuroticism Fund",
+     "Renaissance Technologies",
+     "Mahamor",
+     "ah mierda",
+     "outpxce [friendtech]"
+    ],
+    "V3": [
+     "MoonMath",
+     "outpxce [friendtech]",
+     "Fried Chicken Enjoyooor",
+     "Crypto Vikings ",
+     "coast escape shell",
+     "Hyperliquidity Trader (HLT)",
+     "8483",
+     "yc-test",
+     "Renaissance Technologies",
+     "Jeeters United"
+    ]
+   },
+   "persistence": 0.2306129648124419,
+   "returns": {
+    "V0": -0.034608854696701566,
+    "V1": -0.1090921753075242,
+    "V2": 0.014173150343386235,
+    "V3": -0.08059216005340755
+   },
+   "top_decile_gross": 0.058063456828225966,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 28.6972208219862,
+   "bottom_decile_gross": -0.04824159468621064,
+   "date": "2024-07-31",
+   "eligible": 51,
+   "names": {
+    "V1": [
+     "BeasterMaster69",
+     "Mile High Club",
+     "Imagine The Smell",
+     "Magixbox",
+     "coast escape shell",
+     "ah mierda",
+     "Water Vault",
+     "yc-test",
+     "Citadel",
+     "outpxce [friendtech]"
+    ],
+    "V2": [
+     "yc-test",
+     "CryptoZer0_",
+     "Citadel",
+     "Magixbox",
+     "22Cap",
+     "4203",
+     "Shyguy Vault",
+     "p1no Strategy",
+     "TraderTur",
+     "Low Neuroticism Fund"
+    ],
+    "V3": [
+     "DJ_",
+     "outpxce [friendtech]",
+     "MoonMath",
+     "Imagine The Smell",
+     "ultrasound-money",
+     "Hyperliquidity Trader (HLT)",
+     "Fried Chicken Enjoyooor",
+     "yc-test",
+     "ah mierda",
+     "coast escape shell"
+    ]
+   },
+   "persistence": 0.25424213741683915,
+   "returns": {
+    "V0": -0.01058853745993095,
+    "V1": 0.030067108768487394,
+    "V2": 0.10909111539049812,
+    "V3": -0.0635122690783475
+   },
+   "top_decile_gross": 0.21388693074266085,
+   "unusable_intervals": 2
+  },
+  {
+   "average_days_held": 27.274544864245755,
+   "bottom_decile_gross": -0.0562702105298164,
+   "date": "2024-08-31",
+   "eligible": 48,
+   "names": {
+    "V1": [
+     "BTCx20",
+     "ah mierda",
+     "Mile High Club",
+     "ultrasound-money",
+     "Magixbox",
+     "Water Vault",
+     "Citadel",
+     "Imagine The Smell",
+     "Drunk Capital ",
+     "Alabama Research "
+    ],
+    "V2": [
+     "Citadel",
+     "CryptoZer0_",
+     "yc-test",
+     "Magixbox",
+     "p1no Strategy",
+     "4203",
+     "22Cap",
+     "BTCx20",
+     "ah mierda",
+     "Low Neuroticism Fund"
+    ],
+    "V3": [
+     "Sifu",
+     "outpxce [friendtech]",
+     "Imagine The Smell",
+     "Hyperliquidity Trader (HLT)",
+     "yc-test",
+     "ah mierda",
+     "22Cap",
+     "100x degen Vault",
+     "ultrasound-money",
+     "Mile High Club"
+    ]
+   },
+   "persistence": -0.03294364542877397,
+   "returns": {
+    "V0": -0.03333154920100517,
+    "V1": 0.001023362882304786,
+    "V2": 0.0031017753506331364,
+    "V3": -0.13804387599481743
+   },
+   "top_decile_gross": -0.024760681536732304,
+   "unusable_intervals": 1
+  },
+  {
+   "average_days_held": 36.060786536016955,
+   "bottom_decile_gross": 0.9454409155976092,
+   "date": "2024-09-30",
+   "eligible": 59,
+   "names": {
+    "V1": [
+     "Mile High Club",
+     "Thickboy Vault",
+     "Citadel",
+     "Rx ",
+     "ah mierda",
+     "Water Vault",
+     "pth dd hzwt",
+     "ultrasound-money",
+     "Magixbox",
+     "Shogun Capital Event Driven Vault"
+    ],
+    "V2": [
+     "Citadel",
+     "CryptoZer0_",
+     "yc-test",
+     "Magixbox",
+     "p1no Strategy",
+     "22Cap",
+     "4203",
+     "ah mierda",
+     "Mahamor",
+     "glider"
+    ],
+    "V3": [
+     "Sifu",
+     "outpxce [friendtech]",
+     "Imagine The Smell",
+     "Hyperliquidity Trader (HLT)",
+     "Tradingwithpremiumsignals",
+     "ah mierda",
+     "Thickboy Vault",
+     "100x degen Vault",
+     "sealplushie",
+     "22Cap"
+    ]
+   },
+   "persistence": -0.25543758358348156,
+   "returns": {
+    "V0": 0.27448946939412894,
+    "V1": 0.15395250906847455,
+    "V2": 0.17780955162912612,
+    "V3": -0.14550223691789235
+   },
+   "top_decile_gross": -0.000748057087233911,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 28.10390157425492,
+   "bottom_decile_gross": 0.5981249827029411,
+   "date": "2024-10-31",
+   "eligible": 64,
+   "names": {
+    "V1": [
+     "Elsewhere",
+     "Rx ",
+     "ah mierda",
+     "Loong",
+     "Citadel",
+     "pth dd hzwt",
+     "Mjn - TK.Ventures ",
+     "sealplushie",
+     "Drunk Capital ",
+     "RA40"
+    ],
+    "V2": [
+     "Citadel",
+     "CryptoZer0_",
+     "Magixbox",
+     "yc-test",
+     "p1no Strategy",
+     "Water Vault",
+     "22Cap",
+     "4203",
+     "Mile High Club",
+     "Imagine The Smell"
+    ],
+    "V3": [
+     "Sifu",
+     "outpxce [friendtech]",
+     "Elsewhere",
+     "cBTC",
+     "Imagine The Smell",
+     "DJ_",
+     "Hyperliquidity Trader (HLT)",
+     "Tradingwithpremiumsignals",
+     "ah mierda",
+     "Loong"
+    ]
+   },
+   "persistence": -0.043215212551641465,
+   "returns": {
+    "V0": 0.24993334500346046,
+    "V1": 0.36664586673255134,
+    "V2": 0.03264499114614315,
+    "V3": 0.38165565441925065
+   },
+   "top_decile_gross": 0.39405539448022786,
+   "unusable_intervals": 1
+  },
+  {
+   "average_days_held": 28.447498373199586,
+   "bottom_decile_gross": -0.19130561939542093,
+   "date": "2024-11-30",
+   "eligible": 81,
+   "names": {
+    "V1": [
+     "2iq trades [moritzpike]",
+     "Loong",
+     "bet moreee",
+     "sealplushie",
+     "Rx ",
+     "Delta_01",
+     "Crypto Vikings ",
+     "pls don't follow me",
+     "\"many will\"",
+     "Mile High Club"
+    ],
+    "V2": [
+     "Citadel",
+     "CryptoZer0_",
+     "Mile High Club",
+     "pls don't follow me",
+     "yc-test",
+     "p1no Strategy",
+     "22Cap",
+     "Imagine The Smell",
+     "4203",
+     "Loong"
+    ],
+    "V3": [
+     "Sifu",
+     "[A] Ventures | IVA labs",
+     "\"many will\"",
+     "cBTC",
+     "Stabilizer",
+     "Elsewhere",
+     "Imagine The Smell",
+     "Loong",
+     "Delta_01",
+     "Mile High Club"
+    ]
+   },
+   "persistence": -0.18488607037636925,
+   "returns": {
+    "V0": -0.08944821071350738,
+    "V1": -0.2772135706726334,
+    "V2": -0.13402949389339658,
+    "V3": 0.0485639676434646
+   },
+   "top_decile_gross": -0.2424601224848772,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 33.61694762125861,
+   "bottom_decile_gross": -0.647977040537463,
+   "date": "2024-12-31",
+   "eligible": 86,
+   "names": {
+    "V1": [
+     "Indog Capital",
+     "Loong",
+     "Hyperliquidity Trader (HLT)",
+     "2iq trades [moritzpike]",
+     "A06",
+     "Delta_01",
+     "[A] Ventures | IVA labs",
+     "Elsewhere",
+     "PH03N1X",
+     "glider"
+    ],
+    "V2": [
+     "Citadel",
+     "Stabilizer",
+     "forager",
+     "Imagine The Smell",
+     "yc-test",
+     "22Cap",
+     "p1no Strategy",
+     "4203",
+     "ah mierda",
+     "Top Chef"
+    ],
+    "V3": [
+     "Sifu",
+     "Stabilizer",
+     "[A] Ventures | IVA labs",
+     "DJ_",
+     "Elsewhere",
+     "0xNigiri",
+     "ah mierda",
+     "Delta_01",
+     "HuskyXBT",
+     "Imagine The Smell"
+    ]
+   },
+   "persistence": 0.17723199028658473,
+   "returns": {
+    "V0": -0.18835224917390536,
+    "V1": 0.0007999813076779341,
+    "V2": -0.15550589132075768,
+    "V3": -0.05948629139363938
+   },
+   "top_decile_gross": -0.0011352671156453914,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 28.508949427083337,
+   "bottom_decile_gross": -0.017157136470697512,
+   "date": "2025-01-31",
+   "eligible": 82,
+   "names": {
+    "V1": [
+     "Statistics",
+     "Indog Capital",
+     "A06",
+     "PH03N1X",
+     "SebasHyperRisk",
+     "Delta_01",
+     "pls don't follow me",
+     "Elsewhere",
+     "Degen Andy ",
+     "Momentum Max"
+    ],
+    "V2": [
+     "Citadel",
+     "Indog Capital",
+     "pls don't follow me",
+     "22Cap",
+     "yc-test",
+     "Elsewhere",
+     "Growi HF",
+     "ah mierda",
+     "Top Chef",
+     "Stabilizer"
+    ],
+    "V3": [
+     "Sifu",
+     "[A] Ventures | IVA labs",
+     "Elsewhere",
+     "ah mierda",
+     "Momentum Max",
+     "Stabilizer",
+     "HuskyXBT",
+     "Delta_01",
+     "PH03N1X",
+     "Long Short HF"
+    ]
+   },
+   "persistence": -0.07562795430607426,
+   "returns": {
+    "V0": -0.16142405603980783,
+    "V1": -0.14396633973409054,
+    "V2": -0.06854831346175136,
+    "V3": -0.3090737617278839
+   },
+   "top_decile_gross": -0.014480768741152339,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 28.58364140436747,
+   "bottom_decile_gross": -0.46933341781175564,
+   "date": "2025-02-28",
+   "eligible": 83,
+   "names": {
+    "V1": [
+     "Statistics",
+     "Elsewhere",
+     "Indog Capital",
+     "Mjn - TK.Ventures ",
+     "AdrenalinLovers",
+     "test54321",
+     "ah mierda",
+     "Syzygy-Strategy",
+     "Tedybe550",
+     "Tedy57123"
+    ],
+    "V2": [
+     "Citadel",
+     "Indog Capital",
+     "AdrenalinLovers",
+     "Elsewhere",
+     "pls don't follow me",
+     "22Cap",
+     "Growi HF",
+     "Makrochronios",
+     "ah mierda",
+     "Delta_01"
+    ],
+    "V3": [
+     "Sifu",
+     "Elsewhere",
+     "SMH",
+     "Asgard Finance",
+     "ah mierda",
+     "[A] Ventures | IVA labs",
+     "Stabilizer",
+     "Delta_01",
+     "test54321",
+     "Growi HF"
+    ]
+   },
+   "persistence": 0.17507893515614126,
+   "returns": {
+    "V0": -0.10499102019814449,
+    "V1": -0.09823509386942965,
+    "V2": -0.1314009492087358,
+    "V3": 0.05313955198991087
+   },
+   "top_decile_gross": -0.1090239644202485,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 35.01659273267469,
+   "bottom_decile_gross": 0.13055441365905596,
+   "date": "2025-03-31",
+   "eligible": 97,
+   "names": {
+    "V1": [
+     "Hyperrr",
+     "Mahamor",
+     "Elsewhere",
+     "Rehobot",
+     "Mjn - TK.Ventures ",
+     "Copin Ambassador's",
+     "certainty",
+     "BULBUL2DAO",
+     "Road to 10 Million",
+     "Tedybe550"
+    ],
+    "V2": [
+     "Citadel",
+     "Indog Capital",
+     "Elsewhere",
+     "22Cap",
+     "Booster",
+     "Makrochronios",
+     "Growi HF",
+     "ah mierda",
+     "yc-test",
+     "WDB Capital"
+    ],
+    "V3": [
+     "Sifu",
+     "Hyperliquidity Trader (HLT)",
+     "Elsewhere",
+     "SMH",
+     "Asgard Finance",
+     "ah mierda",
+     "Hyperrr",
+     "[A] Ventures | IVA labs",
+     "Serpentine",
+     "Stabilizer"
+    ]
+   },
+   "persistence": 0.0742491485798444,
+   "returns": {
+    "V0": 0.049531804312918565,
+    "V1": 0.33256207319293496,
+    "V2": -0.06674722672610693,
+    "V3": 0.042488649996892204
+   },
+   "top_decile_gross": 0.41311515568111834,
+   "unusable_intervals": 0
+  },
+  {
+   "average_days_held": 28.06046457486711,
+   "bottom_decile_gross": 0.17987621657158362,
+   "date": "2025-04-30",
+   "eligible": 108,
+   "names": {
+    "V1": [
+     "Hyperliquidity Trader (HLT)",
+     "Hyperrr",
+     "certainty",
+     "Mahamor",
+     "gaspedal",
+     "Mjn - TK.Ventures ",
+     "TA trader",
+     "4 ice cream",
+     "@PurrfectCatsHL",
+     "Rehobot"
+    ],
+    "V2": [
+     "Citadel",
+     "Indog Capital",
+     "Road to 10 Million",
+     "Elsewhere",
+     "Makrochronios",
+     "22Cap",
+     "Growi HF",
+     "Spitfire",
+     "manicpt",
+     "yc-test"
+    ],
+    "V3": [
+     "Sifu",
+     "Hyperliquidity Trader (HLT)",
+     "Growi HF",
+     "Martyrbit",
+     "Elsewhere",
+     "[ Systemic Strategies ] L/S Grids",
+     "Hyperrr",
+     "[A] Ventures | IVA labs",
+     "Stabilizer",
+     "Delta_01"
+    ]
+   },
+   "persistence": -0.03874414735762632,
+   "returns": {
+    "V0": 0.05209948412554831,
+    "V1": 0.1442040005494552,
+    "V2": -0.0028116424036813996,
+    "V3": 0.17181851876484772
+   },
+   "top_decile_gross": 0.1691279771839112,
+   "unusable_intervals": 1
+  },
+  {
+   "average_days_held": 27.95325617623824,
+   "bottom_decile_gross": -0.1128372279503006,
+   "date": "2025-05-31",
+   "eligible": 126,
+   "names": {
+    "V1": [
+     "Y\u1d52\u1d58 O\u1db0\u02e1\u02b8 L\u1da4\u1d5b\u1d49 O\u1db0\u1d9c\u1d49",
+     "\u6211\u7231\u5c0f\u59d0",
+     "Hyperrr",
+     "stromena",
+     "Hyperliquidity Trader (HLT)",
+     "ski lambo beach ",
+     "Serpentine",
+     "[A] Ventures | IVA labs",
+     "gaspedal",
+     "4 ice cream"
+    ],
+    "V2": [
+     "Citadel",
+     "Indog Capital",
+     "Road to 10 Million",
+     "Makrochronios",
+     "Delta_01",
+     "22Cap",
+     "Growi HF",
+     "yc-test",
+     "Spitfire",
+     "manicpt"
+    ],
+    "V3": [
+     "Sifu",
+     "Growi HF",
+     "Hyperliquidity Trader (HLT)",
+     "[ Systemic Strategies ] L/S Grids",
+     "Martyrbit",
+     "Scott Phillips Trading Vault",
+     "Hyperrr",
+     "[A] Ventures | IVA labs",
+     "Serpentine",
+     "Delta_01"
+    ]
+   },
+   "persistence": 0.2000341864813537,
+   "returns": {
+    "V0": -0.02299429475160723,
+    "V1": -0.054106736357243376,
+    "V2": 0.01696666129097999,
+    "V3": -0.07031858001045468
+   },
+   "top_decile_gross": -0.05091442029530991,
+   "unusable_intervals": 2
+  }
+ ],
+ "persistence": {
+  "mean": 0.0567628036626818,
+  "months": 15,
+  "positive_months": 9,
+  "t": 1.401339551508832
+ },
+ "rules": {
+  "V0": {
+   "annual_return": -0.4499155669383307,
+   "annual_vol": 0.5737215872843776,
+   "largest_fall": 0.5608759911617042,
+   "months": 15,
+   "positive_months": 0.3333333333333333,
+   "t_excess": -0.9022537473497955,
+   "total": -0.5262636673789041,
+   "worst_month": -0.30656723910298017
+  },
+  "V1": {
+   "annual_return": -0.2133497405543323,
+   "annual_vol": 0.7487299289845191,
+   "largest_fall": 0.48631832868028313,
+   "months": 15,
+   "positive_months": 0.5333333333333333,
+   "qualifies": false,
+   "t_excess": -0.022767587755224108,
+   "total": -0.2591554117256101,
+   "worst_month": -0.32001058314159553
+  },
+  "V2": {
+   "annual_return": -0.45374833043585894,
+   "annual_vol": 0.5106828635798467,
+   "largest_fall": 0.5382209182584868,
+   "months": 15,
+   "positive_months": 0.4666666666666667,
+   "qualifies": false,
+   "t_excess": -1.0756762268341105,
+   "total": -0.5303860689873188,
+   "worst_month": -0.384911727518507
+  },
+  "V3": {
+   "annual_return": -0.7915329168219456,
+   "annual_vol": 0.8891719060991755,
+   "largest_fall": 0.8822271743603796,
+   "months": 15,
+   "positive_months": 0.4,
+   "qualifies": false,
+   "t_excess": -1.257501712722828,
+   "total": -0.8591370230545459,
+   "worst_month": -0.6427477290900581
+  }
+ },
+ "sensitivity_withdrawals_at_end": {
+  "persistence": {
+   "mean": 0.07571912192990897,
+   "months": 15,
+   "positive_months": 11,
+   "t": 1.9440081347543245
+  },
+  "rules": {
+   "V0": {
+    "annual_return": -0.26577590687186636,
+    "annual_vol": 0.6705381786955324,
+    "largest_fall": 0.49277864106321023,
+    "months": 15,
+    "positive_months": 0.4666666666666667,
+    "t_excess": -0.22365414881080412,
+    "total": -0.3203492673483008,
+    "worst_month": -0.3126747672128973
+   },
+   "V1": {
+    "annual_return": 1.4269245885951092,
+    "annual_vol": 1.6446251666458356,
+    "largest_fall": 0.40109448131037984,
+    "months": 15,
+    "positive_months": 0.5333333333333333,
+    "t_excess": 1.1178140380723307,
+    "total": 2.029147018980697,
+    "worst_month": -0.3187664140717844
+   },
+   "V2": {
+    "annual_return": -0.4135307961056739,
+    "annual_vol": 0.5549908560335737,
+    "largest_fall": 0.4955519949080651,
+    "months": 15,
+    "positive_months": 0.4,
+    "t_excess": -0.8117548149712404,
+    "total": -0.48677652284275275,
+    "worst_month": -0.38222908805083883
+   },
+   "V3": {
+    "annual_return": -0.712437529872413,
+    "annual_vol": 1.0132827875398833,
+    "largest_fall": 0.8435530581158507,
+    "months": 15,
+    "positive_months": 0.4666666666666667,
+    "t_excess": -0.7057394270839641,
+    "total": -0.7894209040456639,
+    "worst_month": -0.6209726146338953
+   }
+  },
+  "top_minus_bottom_decile": {
+   "mean": 0.4388070520487512,
+   "months": 15
+  }
+ },
+ "shortlist": [],
+ "top_minus_bottom_decile": {
+  "mean": 0.11362543758672876,
+  "months": 15
+ },
+ "vaults_loaded": 3302
+}

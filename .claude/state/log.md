@@ -4893,3 +4893,138 @@ Ref: #1281, #1285, #1270, #1271, #1269, #1286, #1287, #1288, #1289, #1127, #1260
 
 **Recommendation.** No build. A quoting bot of our own at the standard fee tier is not a route to profit on a liquid market; the bot stays paused.
 - ΔP: none. ΔR: none taken. C: research only. E: the results file above.
+
+## [D-2026-11-23-02] 2026-11-23 ~18:30 UTC · track-record + action · quant research (Claude, project thread "Find a profitable crypto strategy mix")
+
+**Authority.** Alex, 2026-11-23 18:15 UTC, project thread: "merge the pr and carry on finding a profitable strategy".
+
+**Action.** PR #1327 merged to `develop` (squash `3c4509c`). That puts `.github/workflows/paper-trend-recorder.yml` on the default branch, so the forward paper test of the slow trend book B0 (D-2026-11-11-03) starts: day 0 is Monday 2026-11-23, recorded on 2026-11-24 before its fill price exists. A manual first run was dispatched on 2026-11-23 to prove the plumbing on a heartbeat day.
+
+**Result.** Prereg `docs/research/experiments/2026-11-23_hedged-staking-yield-prereg.md` (commit `18b9c96`). Staking token long, same coin's Binance perp short, net of 0.30% a year in costs, on total capital with 25% extra margin: ETH 10.2% (2023), 13.5% (2024), 6.1% (2025), 3.4% (2026 to October, annualised); SOL 3.7% (2026; the JitoSOL series starts 2025-03-26). Gate was 7% in both 2025 and 2026. **H0 supported, no build.** Results: `docs/research/experiments/2026-11-23_hedged-staking-yield-results.md`.
+
+**Recommendation.** Nothing to build from the passive yields at current funding. In 2026 only the Hyperliquid vault (about 8%) paid clearly more than idle dollars.
+- ΔP: none. ΔR: none taken. C: research only. E: the results file above.
+
+## [D-2026-11-23-03] 2026-11-23 ~19:30 UTC · track-record · quant research (Claude, project thread "Find a profitable crypto strategy mix")
+
+**Authority.** Alex, 2026-11-23 18:15 UTC, project thread: "merge the pr and carry on finding a profitable strategy".
+
+**Result 1 (spike fade, first test).** Prereg `docs/research/experiments/2026-11-23_spike-fade-prereg.md` (commit `c6dd8c0`), which discloses the post-hoc BTC exploration that led to it. Rule: bid and ask a volatility-scaled distance from the last trade, refreshed every 100 ms and live 250 ms later, filled only by a trade through them, one position at a time, exit after 300 s, 8 bp round-trip cost. ETH, SOL, XRP perps 2025-11..2026-10: +12.5 bp per trade net over 301 trades, positive in each coin, 12.5% a year on average, but pooled t = 2.03 (2.5 required) and XRP had 60 trades (100 required). **H0 by the gates.** Results: `2026-11-23_spike-fade-results.md`.
+
+**Result 2 (replication, unchanged rule, six untouched sets).** Prereg `2026-11-23_spike-fade-replication-prereg.md` (commit `c8d3bd3`). ETH, SOL, XRP 2024-11..2025-10 and DOGE, 1000PEPE, SUI 2025-11..2026-10: pooled −2.2 bp per trade net over 3,422 trades (t = −0.94); 5 of 6 sets positive; XRP 2024-25 lost 206% of its account (distance set from a quiet year; 53.5% lost on 10 Oct 2025 alone); SOL lost 15.4% on 2 Mar 2025. **H0: gates 1, 3 and 4 fail. The idea is closed on historical data.** Results: `2026-11-23_spike-fade-replication-results.md`.
+
+**Recommendation.** No build. The before-cost reversal after a spike is real in nine of ten sets, and after costs it behaves like selling insurance. Any adaptive version can only be judged on future data with the rule fixed first, on Alex's decision.
+- ΔP: none. ΔR: none taken. C: research only. E: the two results files above.
+
+## [D-2026-11-24-01] 2026-11-24 ~11:30 UTC · track-record · quant research (Claude, project thread "Find a profitable crypto strategy mix")
+
+**Authority.** Alex, 2026-11-24 10:44 UTC, project thread: chose "Yes, stricter bar, paper first" on the decision card "Allow one-off tests on the 2025-26 period I had declared used up?" (the option: one look per candidate, written down first, a pass must still paper trade before any money). And Alex, 10:46 UTC, on hedged staking: "Maybe we can also try it with other coins or a mix until we find something even more profitable?"
+
+**Window note.** This supersedes the closure of the 2025-01 → 2026-10 window in [D-2026-11-11-04] for one preregistered look per candidate, with a multiplicity-corrected bar (t ≥ 2.61 for eleven candidates). The earlier entry is not edited.
+
+**Result 1 (trend book exam).** Prereg `docs/research/experiments/2026-11-24_trend-book-2025-26-exam-prereg.md` (commit `9d3b792`, before either book saw a day after 2024-12-31). B0 (the book in the forward paper test): +4.6%/yr, Sharpe 0.12 above idle dollars, t 0.16, drawdown 14.1%, 2025 +4.2%, 2026 +4.3%; BTC −17% and the equal-weight top 30 −70% over the same window. Q1 (B0 only in quiet markets, a post-hoc rule from the 2026-11-11 design split): +7.9%/yr, Sharpe 0.36, 2025 −5.4%, 2026 +21.5%. **Both FAIL. H0 supported.** Q1 closed. B0's forward recording continues to its fixed checkpoints; no executor work. Results: `2026-11-24_trend-book-2025-26-exam-results.md`.
+
+**Result 2 (hedged staking, 16 coins, two mixes).** Prereg `2026-11-24_hedged-staking-wide-prereg.md` (commit `cd2d628`). On total capital after costs: M1 equal weight +2.6% (2025), −4.2% (2026), drawdown 7.3%; M2 top three by trailing 30-day yield +8.5% (2025), +0.2% (2026), drawdown 2.8%. Gate was 7% in both years. **H0 supported, no build.** Staking yields of 8-13% (APT, ICP, DOT, MON) were offset by funding paid by the short; BERA's short paid 46-66% a year. LINK alone cleared 7% in both years (8.2%, 7.5%), one of sixteen in hindsight, not a pass. Results: `2026-11-24_hedged-staking-wide-results.md`.
+
+**Recommendation.** No build. The 2025-26 window has now faced eleven trading candidates and two yield mixes; none passed.
+- ΔP: none. ΔR: none taken. C: research only. E: the two results files above.
+
+## [D-2026-11-24-02] 2026-11-24 ~12:15 UTC · track-record · quant research (Claude, project thread "Find a profitable crypto strategy mix")
+
+**Authority.** Alex, 2026-11-23 18:15 UTC, project thread: "carry on finding a profitable strategy"; and the 2026-11-24 decision recorded in [D-2026-11-24-01].
+
+**Result.** Prereg `docs/research/experiments/2026-11-24_token-unlock-short-prereg.md` (commit `2acd983`, before the simulator saw a price). Hypothesis: a coin with a large team or investor cliff unlock coming underperforms similar coins by more than the cost of the short. 877 events on 76 coins (DefiLlama emission files matched to Binance perps); short the coin, long the equal-weight basket of liquidity ranks 31-100; three windows (14 days before to the day; 7 before to 7 after; 30 before to 14 after); 1.0% round trip, actual funding, 30% intraday stop. Design on data cut at 2024-12-31 (fit 2022-23, validation 2024): portfolio Sharpe −0.76 / −0.11, −0.60 / −0.57, −1.02 / +0.82. **No window qualifies. H0 at Stage A; Stage B did not run and the 2025-26 window was not touched.** With a BTC hedge the same windows show 51-100% for 2024, which is small coins falling against BTC and not an unlock effect. Results: `2026-11-24_token-unlock-short-results.md`.
+
+**Recommendation.** No build. No further unlock-short variants on this data.
+- ΔP: none. ΔR: none taken. C: research only. E: the results file above.
+
+## [D-2026-11-24-03] 2026-11-24 ~12:00 UTC · track-record · quant research (Claude, project thread "Find a profitable crypto strategy mix")
+
+**Authority.** Alex, 2026-11-24 11:28 UTC, project thread: chose "Test dollar-yield ideas next" on the decision card "Choose where the search for a profitable strategy goes next?".
+
+**Result.** Prereg `docs/research/experiments/2026-11-24_dollar-yield-prereg.md` (commit `5c384bd`). Hypothesis: a simple rule over large on-chain dollar pools earned at least 7% a year after switching costs in both 2025 and January-October 2026. 200 DefiLlama stablecoin pools (today's survivors, so an upper bound), each counted while above 50 million dollars, base yield only. D1 every pool equal weight 3.1% / 2.5%; D2 lending top three by trailing yield 5.2% / 5.4%; D3 any pool top three 6.6% / 8.2%; D4 exchange pools 0.0% / −0.2%; D5 yield tokens 3.3% / 3.9%. **H0 for all five, no build.** Established lending (Aave, Sky, Morpho, Fluid) paid 3 to 4%; D3's 2026 figure came from rotating through new synthetic-dollar tokens with unmeasured principal risk. Results: `2026-11-24_dollar-yield-results.md`.
+
+**Recommendation.** No build. Across the programme (about 43 candidates), what paid more than idle dollars in 2026 was the Hyperliquid vault (about 8%), hedged LINK staking (7.5%, hindsight pick, forward check fixed) and new synthetic-dollar tokens (7-8%, unmeasured risk). The forward tests already running (trend book, LINK, Polymarket) and the funding watcher are what remains.
+- ΔP: none. ΔR: none taken. C: research only. E: the results file above.
+
+## [D-2026-11-24-04] 2026-11-24 ~13:20 UTC · track-record · quant research (Claude, project thread "Find strategies returning 10% a year")
+
+**Authority.** Alex, 2026-11-24 12:47 UTC, project thread: "Let's expand the scope a bit outside crypto. Let's say I have £5000 in crypto at the moment. Can you find some good investments or trading strategies that can be profitable with 10% + returns a year? I've heard forex can be great for this as there are quite predictable patterns".
+
+**Result.** Prereg `docs/research/experiments/2026-11-24_gbp-portfolios-10pct-prereg.md` (commit `33c77b1`, before the script existed). A measurement, not a search: seven plain portfolios in pounds, 1997-01 → 2026-10, bar = 10%/yr over the window and in both halves with a largest fall ≤ 40%. US stocks 10.6%/yr (5.9% / 15.7% by half, fall 51.6%, 11.5 years under water); world stocks 9.2% (fall 50.8%); 60/40 7.7% (24.7%); US stocks with a ten-month trend filter 9.9% (9.0% / 10.8%, fall 20.7%); 2x US stocks 13.9% (2.9% / 26.2%, fall 86.4%); 2x with the filter 14.5% (12.7% / 16.4%, fall 44.1%); 2x stocks and long bonds 13.6% (10.5% / 16.8%, fall 53.2%); pound cash 2.8%. **No portfolio MEETS; two MEET WITH DEEP LOSSES (both leveraged). H0.** The 2x model runs about 0.7 points a year above a real 2x fund since 2006. US stocks since 1871 (dollars): 9.2%/yr, 39% of ten-year periods at 10%/yr or more. The forex part of the question was already answered by the 2026-11-10 bake-off (no rerun).
+
+**Recommendation.** Nothing to build; no money moved; bot stays paused. Reported to Alex as a record of the past, not a forecast or personal advice.
+- ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-11-24_gbp-portfolios-10pct-results.md`.
+
+## [D-2026-11-24-05] 2026-11-24 ~21:50 UTC · track-record · quant research (Claude, project thread "Find strategies returning 10% a year")
+
+**Authority.** Alex, 2026-11-24 21:17 UTC, project thread: "Can you investigate Forex some more. Can you spot any patterns over weeks/months/years that would make consistent profitable trades".
+
+**Result.** Prereg `docs/research/experiments/2026-11-24_fx-slow-patterns-prereg.md` (commit `be5c1b3`, before the script existed). Two stages with a wall: scan 31 candidates (15 published slow rules and their opposites, one blend) on nine major pairs over 1987-01 → 2014-12 only; at most five with Sharpe ≥ 0.40 after retail costs and both halves positive go once to 2015-2026. Best after costs: blend of carry, 3-month winners and cheapness 0.28 (0.63 before costs, 1.2%/yr over cash), five-year reversal 0.27 (0.50 before). **None qualifies; Stage B not run; the 2015-2026 window stays at fifteen candidates. H0.** Descriptive: 5 of 108 calendar-month averages beyond two standard errors (4.9 expected by chance), 0 of 45 weekday averages, return autocorrelation inside the no-pattern band at 1 week, 1, 3 and 12 months. Reference: the 2026-11-10 carry rule shows Sharpe 0.37 after costs on 1987-2014 against its known 0.04 on 2015-2026.
+
+**Recommendation.** No build, no account. No further forex patterns at these horizons on price and interest-rate history.
+- ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-11-24_fx-slow-patterns-results.md`.
+
+## [D-2026-11-24-06] 2026-11-24 ~22:35 UTC · track-record · quant research (Claude, project thread "Find strategies returning 10% a year")
+
+**Authority.** Alex, 2026-11-24 22:25 UTC, project thread: "What if I get you to actively manage a portfolio?"; 22:27 UTC, chose "Paper portfolio vs the index" on the decision card "Choose how I should manage a portfolio for you, if at all?" (£5,000 on paper, six months, each decision logged first, scored against a world index fund, no money).
+
+**Action.** Prereg `docs/research/experiments/2026-11-24_paper-portfolio-prereg.md` (commit `86a0286`, before the opening portfolio was chosen): 18 London-listed funds allowed, long only, 35% cap per fund, 0.10% per pound traded, benchmark VWRP bought once, weekly reviews on Monday before the London open, each decision pushed before the close it fills at, scored at the close of 2027-05-26 (AHEAD at +3 points with a fall no more than 3 points deeper; BEHIND at −3; otherwise NO CLEAR DIFFERENCE). Opening decision 001 pushed 22:33 UTC (commit `ac3d2af`), filling at the 2026-11-25 close: S&P 500 25%, world quality 15%, FTSE 100 15%, world value 8%, Europe ex UK 7%, cash fund 15%, short gilts 10%, US Treasuries 5%. Scorer `experiments/paper_portfolio.py` (standard library; `selftest` passes). A weekly scheduled task runs the reviews.
+
+**Stated expectation.** No better than the index after costs. A 3-point lead in six months happens by luck about one time in four or five; money is only discussed after two consecutive AHEAD periods.
+- ΔP: none. ΔR: none taken (paper). C: one short session a week. E: `docs/research/paper_portfolio/`.
+
+## [D-2026-12-01-01] 2026-12-01 ~13:20 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 12:43 UTC, project thread: "Let's get back to the trading bot - I want to try a bit harder to find a way to make it profitable. What else can we test? Please do some thorough research and let's try some new ideas".
+
+**Result.** Five idea families that use information the earlier ~43 candidates never saw, each preregistered and pushed before its script existed, each with a design stage on data to 2024-12-31 and a shortlist rule. No candidate was shortlisted in any of them, so no exam was run and the 2025-01..2026-10 window stays at 18 candidates.
+1. **Selling weekly BTC/ETH options at real Deribit trade prices** (prereg `42f164a`; 1.11m trades, 260 Fridays 2020-24): straddle held -7.0%/yr, hedged daily -0.5%, strangle -10.6% at 15% target volatility. Premium 6.46% vs average move 6.46% (BTC), 7.61% vs 8.24% (ETH); implied 58.6 / 69.1 vs realised 65.5 / 83.0. BTC hedged alone +7.5%/yr, Sharpe 0.45 (not a candidate).
+2. **Crowd positioning on Binance futures** (prereg `f1092ce`, Amendment 1 `ab49ee6` after the first design run: ratios exist for coins other than BTC only from 2022, and "against the crowd" is long large / short small, so only size-neutral scores can be shortlisted): 20 candidates, none has fit Sharpe >= 0.7 and 2024 Sharpe >= 0.3. Aggressive-buying score has rank correlation 0.07 (t 3.6-4.0) with next week's return but earns Sharpe 0.42 / 0.22 after costs and funding.
+3. **Following Hyperliquid vaults by past record** (prereg `f1092ce`; 3,302 vaults incl. closed; 15 months to 2025-06): average eligible vault -45%/yr to depositors, hot hands -21%, steady record -45%, biggest -79%; persistence rank correlation 0.06 (t 1.4). Hot-hands figure is not robust to how withdrawals are treated; the others are.
+4. **Time of day and mood gauges** (prereg `1174d49`): buying 21:00 and selling 23:00 UTC earns 8.3 bp/day in BTC and 9.3 in ETH before costs (t about 3.5, replicating Quantpedia) and -13.9% / -11.8% a year after a 12 bp round trip. Fear and greed, stablecoin growth and MVRV timing: none passes; MVRV has three decisions in seven years.
+5. **Time of day with patient resting orders** (prereg `12c109d`, one-minute bars): all entries and exits fill resting; 4.2 bp/day after 4 bp fees, 14.5%/yr BTC, Sharpe 0.59 (0.7 needed), largest fall 34.5%; 7.7 bp/day before mid-2022 and 0.9 since.
+
+**Recommendation.** No build. About 70 candidates in the programme, none passes. The time-of-day effect is the only clearly real regularity found and it has faded to the size of the lowest retail fee. Forward tests already running (trend book, hedged LINK, Polymarket, paper portfolio) and the funding watcher are unchanged.
+- ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_*-results.md`.
+
+## [D-2026-12-01-02] 2026-12-01 ~15:10 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 12:43 UTC, project thread: "Let's get back to the trading bot - I want to try a bit harder to find a way to make it profitable. What else can we test? Please do some thorough research and let's try some new ideas". A decision card offering this round was posted at about 13:20 UTC with this option recommended and was unanswered when the round finished; the round used only reversible research steps. Window rule: Alex, 2026-11-24 10:44 UTC, "Yes, stricter bar, paper first".
+
+**Result.** Prereg `docs/research/experiments/2026-12-01_last-round-three-leads-prereg.md` (commit `d3901f7`, before any of the three was coded). Three follow-ups to the leads left by [D-2026-12-01-01]; three candidates used the 2025-01..2026-10 window, which has now faced 21 (bar t 2.82).
+1. **One-month BTC options sold and hedged daily (MB)**: design 2020-24 9.4%/yr, Sharpe 0.70, positive all five years, shortlisted (ETH and the mix were not). Exam, one look: 7.7%/yr, volatility 8.1%, t 1.29, largest fall 5.8%, 2025 +11.1%, 2026 +3.1%. **FAIL** (under 10% a year). Nearest miss of the programme.
+2. **Daily buying pressure (B7, B3, B1)**: 3-day score Sharpe 1.10 before costs, costs 17% a year; 7-day score fit 0.89, 2024 -0.91. Nothing shortlisted. H0, exam not run.
+3. **Delisting announcements** (63 coin-events, 25 announcements, 2023-01..2026-10, no design stage, one look): **short (N-) PROVISIONAL**: +5.6% per event after costs, 60% profitable, 19 stopped out, clustered t 0.84; account 2025-26 +18.2%/yr, largest fall 12.3%, 2025 +20.8%, 2026 +12.5%, 2024 -3.2%. **Long (N+) FAIL**: account -21.9%/yr, fall 50.3%. Labelled non-preregistered sensitivity: the short's profit disappears with a 15% stop or a 3-day hold, and the mean is +0.9% per event without the three best announcements.
+
+**Action.** Forward paper record of N- fixed in the results file: rule frozen at `93bd976`, entries from 2026-10-25, scored once on 2027-05-26 (alive = at least 15 events, mean positive with 2% and 10% stop slip, account positive). No money, nothing built into the bot.
+
+**Recommendation.** No build. The search on free historical data is complete: about 75 preregistered candidates, none passes. Forward records running: trend book, hedged LINK, Polymarket, paper portfolio, delisting short; funding watcher unchanged. The bot stays paused.
+- ΔP: none. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_last-round-three-leads-results.md`.
+
+## [D-2026-12-01-03] 2026-12-01 ~16:40 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 15:20 UTC, project thread: "Try harder"; 15:21 UTC: "Think outside the box, Do actual research online. Think like an expert trader". Sent after [D-2026-12-01-02] reported the search on past data complete; that statement is withdrawn at his instruction. Window rule: Alex, 2026-11-24 10:44 UTC, "Yes, stricter bar, paper first".
+
+**Result.** Online research (sources in the zero-fee results file), then two preregistered tests. The 2025-01..2026-10 window has now faced 23 candidates.
+1. **Time of day on a zero-fee venue** (prereg `31e1751`). Lighter charges retail accounts no fee on perpetuals (300 ms taker delay); measured cost of taking $5,000 of BTC is under 1 bp. At 1 bp a side the BTC 21:00-23:00 UTC rule made 22.6%/yr in 2020-24 (Sharpe 1.03) and was shortlisted. Exam, one look: 8.0%/yr, t 0.53, largest fall 11.7%, 2025 +24.3%, 2026 -7.3%. **FAIL**. A rising-market effect.
+2. **Being the house: hedged liquidity pools** (prereg `04932d3`). Hedged JLP, hedged GMX GM pools and HLP qualified on data to 2024; their equal-weight basket HB was the one exam candidate. Exam, one look: **12.8%/yr, largest fall 1.4%, 2025 +16.4%, 2026 +7.1%, monthly t 2.91 against 2.85. PASS**, the first of the programme. Set beside it as the prereg required: the pace since April 2026 is about 6%/yr; the decisive risk (a pool or venue being drained: Drift April 2026, GMX v1 July 2025, Lighter November 2026) is not in the data; one member lost once turns the result to about -10%/yr; on the two members not seen before, t is 2.77.
+
+**Action.** Forward paper record of HB fixed in its results file: `house.py` at `d8674c2`, from 2026-11-01, interim 2027-02-08, verdict 2027-05-26 (holds = pace at least 7%/yr, fall at most 5%, no member loss event). No money deposited anywhere. A decision card asks Alex what follows.
+
+**Recommendation.** No live build and no deposit on this evidence. HB is pay for carrying exploit risk and the pay is currently low; it is nonetheless the first candidate with a mechanism, an out-of-sample record and capacity for a small account. The bot stays paused.
+- ΔP: none yet. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_house-vaults-results.md`, `2026-12-01_zero-fee-time-of-day-results.md`.
+
+## [D-2026-12-01-04] 2026-12-01 ~18:20 UTC · track-record · quant research (Claude, project thread "Find a profitable trading bot strategy")
+
+**Authority.** Alex, 2026-12-01 17:11 UTC, decision card "Choose what happens next with the house-pool basket that passed": chose "Keep searching in this direction" (more pools, and rules for when the pay is worth the risk). Window rule: Alex, 2026-11-24 10:44 UTC, "Yes, stricter bar, paper first".
+
+**Result.** Prereg `docs/research/experiments/2026-12-01_house-vaults-replication-prereg.md` (`995fa0c`, before the script was extended and before the pools' prices were downloaded). The 2025-01..2026-10 window has now faced 24 candidates.
+1. **Replication on unseen pools (HA).** Sixteen other GMX (Arbitrum) markets listed before 2024-07-01, hedged by the rule of [D-2026-12-01-03] at 12 bp per hedge trade; twelve qualified on data to 2024. Exam, one look: **13.1%/yr, largest fall 3.1%, 2025 +13.4%, 2026 +10.5%, monthly t 3.58 against 2.87. PASS.** All twelve pools positive over the window. Same venue as part of the first basket, so it confirms the mechanism and adds no safety.
+2. **Measured exploit loss rate (not a strategy).** DefiLlama "Derivatives" protocols with at least $20m of deposits, 2021-01..2026-11: 67 protocol-years, 13 events, **5.2% of deposits a year** equal-weighted (4.0% by size; 3.7% without the Mirror May-2022 entry, an artefact of the rule). Three events carry it: Mango 2022 (100%), Drift 2026 (91%), Ostium 2026 (44%). A loss of 40% or more: about 1 in 17 to 22 protocol-years.
+3. **Pay against risk.** Earned 12.8% and 13.1% in 2025-26; idle dollars 4%; risk about 5%. Worth holding above a pace of about 12%/yr (preregistered rule). Pace over the 60 days to 2026-10-31: 7.2% and 5.9%. Not worth holding now. The switch applied to the past (description only) made 9.5%/yr against 12.8% always-held.
+
+**Action.** HA and the pay rule added to the forward record (rule at `a3f3f53`, from 2026-11-01, interim 2027-02-08, verdict 2027-05-26). No money deposited anywhere.
+
+**Recommendation.** No deposit and no live build now: the edge is real (two preregistered passes) but at today's pace it does not cover its measured risk. Revisit when the pace is above about 12%/yr. The bot stays paused.
+- ΔP: none yet. ΔR: none taken. C: research only. E: `docs/research/experiments/2026-12-01_house-vaults-replication-results.md`.

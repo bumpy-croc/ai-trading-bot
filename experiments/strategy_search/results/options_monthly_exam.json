@@ -1,0 +1,49 @@
+{
+ "candidates": {
+  "MB": {
+   "size": 1.0,
+   "sized": {
+    "annual_return": 0.07654362607258869,
+    "annual_vol": 0.08086586897770687,
+    "largest_fall": 0.0579401893018866,
+    "losing_weeks": 0.4090909090909091,
+    "sharpe": 0.9533105866754905,
+    "t": 1.2907886362829541,
+    "verdict": "FAIL",
+    "weeks": 22,
+    "worst_week": -0.032488929930645304,
+    "years": {
+     "2025": 0.11060298336990249,
+     "2026": 0.030779627468990878
+    }
+   }
+  }
+ },
+ "data": {
+  "BTC": {
+   "average_days": 30.545454545454547,
+   "average_implied_vol": 0.430025,
+   "average_straddle_premium": 0.09893171310227836,
+   "months": 22,
+   "priced_from": {
+    "taker sells": 22
+   },
+   "realised_vol_daily": 0.42469933077953514,
+   "skipped": 0
+  },
+  "ETH": {
+   "average_days": 30.545454545454547,
+   "average_implied_vol": 0.61175,
+   "average_straddle_premium": 0.14067308146674848,
+   "months": 22,
+   "priced_from": {
+    "all trades less haircut": 4,
+    "all trades, wide band, less haircut": 2,
+    "taker sells": 16
+   },
+   "realised_vol_daily": 0.6692627074784089,
+   "skipped": 0
+  }
+ },
+ "t_bar": 2.822713881428936
+}

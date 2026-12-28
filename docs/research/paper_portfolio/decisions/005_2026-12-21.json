@@ -1,0 +1,18 @@
+{
+ "id": 5,
+ "type": "review",
+ "logged_at": "2026-12-21T06:42:44Z",
+ "weights": null,
+ "state_at_review": "Valued at the close of Thursday 2026-12-17, sixteen trading days in: portfolio 5,129.13, benchmark 5,242.16, gap -2.26 points (it was -1.37 a week ago). The price feed has no close yet for Friday 18 December for any of the London funds, so Friday is not in these figures; the FTSE 100 rose 0.8% and the S&P 500 1.5% that day, which will probably widen the gap a little more. Largest fall so far: portfolio 3.04%, benchmark 4.82%. Decision 004 (no change) filled at the 2026-12-14 close.",
+ "rationale": "No change. The week was a round trip that shows why I did not trade on the mid-month reading a week ago. The S&P 500 fell on Tuesday to its lowest close since April and then rose 5.9% in three days, led by chip makers (the semiconductor index +11% on the week). The world index fund went from 137.4 to 135.6 and back to 139.6. A week ago it was 0.7% below its ten-month average; now it is 0.5% above (139.56 against about 138.9). Had I cut shares last Monday I would have sold near the low. The portfolio lost ground for a reason that is mine and not the cash: the FTSE 100 fund fell 2.3% while the index rose 1.2%. The Bank of England held at 4% on Thursday by five votes to four, against an expected rise, citing falling energy prices; the FTSE 100 is heavy in oil companies, so cheaper energy that helps the rate outlook hurts that holding. That is a real weakness in the reasoning for holding 18% in it, which I described as cheap and less dependent on AI without weighing its dependence on oil. One week is not enough to reverse a holding chosen for six months, and the rebound was in exactly the shares this portfolio was built to hold less of (Nasdaq 100 +4.5%), but I will judge the UK weight at the 4 January review together with the month-end rule instead of treating it as settled.",
+ "would_change_my_mind": "The month-end rule is unchanged: on the December month-end close of the world index fund against its ten-month average, acted on at the 4 January review, above it add shares, below it back to 70% shares or lower. New: at the same review, cut the FTSE 100 fund from 18% towards 12% in favour of the S&P 500 or world quality if oil has kept falling and the fund has lagged the world index again over the two weeks to then. Outside price moves, stress in credit tied to AI borrowing or a restatement at one of the large AI companies would take shares down at the next review.",
+ "expectation": "Still that this will not beat the index after costs. The portfolio is 2.3 points behind after sixteen trading days, close to the 3 points that would count as BEHIND at the end. The weekly t-statistic is -0.36 over three weeks, which says nothing yet either way.",
+ "evidence": [
+  "experiments/paper_portfolio.py and experiments/paper_portfolio.py funds (closes to 2026-12-17; no 2026-12-18 close in the feed for the London funds at the time of writing)",
+  "VWRP adjusted closes from Yahoo: month ends 2026-03 to 2026-11 and the 2026-12-17 close of 139.56; ten-value average 138.92",
+  "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+  "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
+  "https://pro.thestreet.com/stock-market-today/2026-12-18"
+ ]
+}
