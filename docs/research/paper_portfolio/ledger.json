@@ -1,16 +1,16 @@
 {
  "status": "running",
  "start_close": "2026-11-25",
- "as_of_close": "2026-12-17",
+ "as_of_close": "2026-12-24",
  "end_close": "2027-05-26",
- "trading_days": 17,
- "portfolio_value": 5129.13,
- "benchmark_value": 5242.16,
- "mix_60_40_value": 5146.39,
- "cash_fund_value": 5008.85,
- "portfolio_return": 0.02583,
- "benchmark_return": 0.04843,
- "gap_points": -2.26,
+ "trading_days": 20,
+ "portfolio_value": 5242.4,
+ "benchmark_value": 5387.15,
+ "mix_60_40_value": 5227.97,
+ "cash_fund_value": 5013.8,
+ "portfolio_return": 0.04848,
+ "benchmark_return": 0.07743,
+ "gap_points": -2.9,
  "portfolio_largest_fall": 0.03041,
  "benchmark_largest_fall": 0.04817,
  "weekly_gap_tstat": -0.36,
@@ -73,20 +73,29 @@
    "change": false,
    "traded": 0.0,
    "cost": 0.0
+  },
+  {
+   "id": 5,
+   "file": "005_2026-12-21.json",
+   "logged_at": "2026-12-21T06:42:44Z",
+   "filled_at_close_of": "2026-12-22",
+   "change": false,
+   "traded": 0.0,
+   "cost": 0.0
   }
  ],
  "pending": [
-  "005_2026-12-21.json"
+  "006_2026-12-28.json"
  ],
  "current_weights": {
-  "CSH2": 0.0703,
-  "IBTM": 0.0511,
-  "IGLS": 0.1008,
-  "IWFQ": 0.1693,
-  "IWFV": 0.1121,
-  "VERG": 0.0685,
-  "VUAG": 0.2531,
-  "VUKG": 0.1747,
+  "CSH2": 0.0688,
+  "IBTM": 0.0499,
+  "IGLS": 0.0987,
+  "IWFQ": 0.1703,
+  "IWFV": 0.1112,
+  "VERG": 0.0693,
+  "VUAG": 0.2557,
+  "VUKG": 0.1761,
   "uninvested": 0.0
  },
  "verdict": null,
@@ -209,6 +218,27 @@
    "benchmark": 5242.16,
    "mix_60_40": 5146.39,
    "cash_fund": 5008.85
+  },
+  {
+   "day": "2026-12-22",
+   "portfolio": 5188.55,
+   "benchmark": 5316.53,
+   "mix_60_40": 5187.34,
+   "cash_fund": 5011.32
+  },
+  {
+   "day": "2026-12-23",
+   "portfolio": 5224.55,
+   "benchmark": 5357.85,
+   "mix_60_40": 5210.78,
+   "cash_fund": 5014.79
+  },
+  {
+   "day": "2026-12-24",
+   "portfolio": 5242.4,
+   "benchmark": 5387.15,
+   "mix_60_40": 5227.97,
+   "cash_fund": 5013.8
   }
  ]
 }
